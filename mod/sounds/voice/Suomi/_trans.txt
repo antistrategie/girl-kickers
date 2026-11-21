@@ -1,0 +1,318 @@
+# Voice Line Translations for Suomi
+# Generated via OpenAI (gpt-4o-transcribe + gpt-5)
+# Total files: 77
+
+Series_Battle_Start__VO_Suomi_Series_Hit__VO_Suomi_Series_Tone_Positive_008.wav
+  JP: ご命令を
+  EN: Awaiting orders.
+
+Series_Battle_Start__VO_Suomi_Series_Tone_Positive_008.wav
+  JP: ご命令を。
+  EN: Awaiting orders.
+
+Series_Cancel__VO_Suomi_Series_Tone_Positive_006.wav
+  JP: 大丈夫です。
+  EN: I'm okay.
+
+Series_Chosen_Auto__VO_Suomi_Series_Tone_Positive_005.wav
+  JP: その
+  EN: That one.
+
+Series_Daily_001.wav
+  JP: 指揮官、この前お話ししていた倉庫の利用率改善についてですが、細かい区分けプランを練ってみました。どうか目を通しておいてください。
+  EN: Commander, about the warehouse utilization improvements we discussed the other day—I’ve put together a detailed zoning plan. Please look it over.
+
+Series_Daily_002.wav
+  JP: 最近グローザ隊長がブループリンなるものを研究しているようです。その、もしよかったら、メイリンさんに味覚モジュールを取り付けてもらうようお願いできないでしょうか。ちょっと気になるもので。
+  EN: Lately, Captain Groza seems to be researching something called Blue Pudding. Um, if it’s alright, could you ask Mei-Lin to install a taste module for me? I’m a little curious.
+
+Series_Daily_003.wav
+  JP: 任務の完遂率があまり芳しくありません。コーラプスピースをできるだけ集めないといけないのに。
+  EN: Our mission completion rate isn’t looking good. We need to collect as many Collapse Pieces as possible.
+
+Series_Daily_004.wav
+  JP: も、こ、この前のはたまたまです！普段はあんな間抜けな振る舞いなんてしません！でなきゃあのソ連の熊と一緒じゃないですか！
+  EN: I-I, th-that last time was just a fluke! I don’t usually act that dumb! Otherwise I’d be no different from that Soviet bear!
+
+Series_Daily_005.wav
+  JP: 任務を割り振る時は、あまり気を使わなくていいですよ、指揮官。確かに人の多いところは苦手ですが、それでも任務のためとあらば克服してみせます。
+  EN: When assigning missions, you don’t need to be overly considerate, Commander. I’m not good with crowds, but I’ll overcome it for the mission.
+
+Series_Daily_006.wav
+  JP: 好きなものですか?うーん、最近はチルドレン・オブ・ボドムの代表曲を聞き返しているのですが、指揮官は知ってますか?あれ、どうしてそんな変な表情をするのですか?
+  EN: What do I like? Hmm... Lately I’ve been replaying Children of Bodom’s classics. Do you know them, Commander? Wait, why the weird face?
+
+Series_Daily_007.wav
+  JP: 指揮官、音楽っていつも心を奮い立たせてくれますよね。是非皆さんにも聞いてもらいたいです。え、ダメなんですか?
+  EN: Commander, music always lifts the spirits, right? I’d love for everyone to hear it. Wait—that’s not allowed?
+
+Series_Daily_008.wav
+  JP: 機動基地での部屋着を注文するとクロウザ隊長から聞きました。できることなら、柔らかい素材を希望したいです。
+  EN: I heard from Captain Kroza that we can order loungewear for the mobile base. If possible, I’d prefer something soft.
+
+Series_Daily_009.wav
+  JP: グローザ隊長って本当に頼りになりますよね。私も頑張って、お姉様みたいにみんなを助けられるような人にならなくては。もちろん、そのみんなの中には指揮官も入っていますよ。
+  EN: Captain Groza is really dependable, right? I have to work hard to become someone who can help everyone like she does. Of course, that includes you too, Commander.
+
+Series_Daily_010.wav
+  JP: メイリンさん、最近なんだか忙しそうです。こう見えて汚染エリアでは色々なバイトをしてたので、簡単なメンテナンス程度なら手伝ってあげられるかもしれません。
+  EN: Ms. Meilin, you seem pretty busy lately. I may not look it, but I’ve done all sorts of odd jobs out in the contaminated zones, so I might be able to help you out with some basic maintenance.
+
+Series_Hit__VO_Suomi_Single_Hit_001.wav
+  JP: どこを見てるんですか?
+  EN: What are you looking at?
+
+Series_Hitted__VO_Suomi_Series_HittedLast.wav
+  JP: きゃっ
+  EN: Eek!
+
+Series_Kill__VO_Suomi_Single_Kill_001.wav
+  JP: 処理完了。
+  EN: Task complete.
+
+Series_Lose__VO_Suomi_Single_Lose_001.wav
+  JP: 私のミスです。指揮官、後で始末書をきちんと書いておきます。トレーニングを二倍、いえ、三倍増やさなくては……
+  EN: My mistake, Commander. I’ll file a proper incident report later. I need to double—no, triple—my training…
+
+Series_Set_Click__VO_Suomi_Series_Tone_Positive_009.wav
+  JP: 平気ですか?
+  EN: Are you okay?
+
+Series_Set_Fall__VO_Suomi_Series_Up_007.wav
+  JP: みんなを守れるようになりたいです。
+  EN: I want to be able to protect everyone.
+
+Series_Skill01__VO_Suomi_Single_Skill_001.wav
+  JP: 配置完了、射撃準備。
+  EN: In position, ready to fire.
+
+Series_Skill02__VO_Suomi_Single_Skill_002.wav
+  JP: 戦うことは私の使命です。
+  EN: Fighting is my duty.
+
+Series_Tone_Negative_001.wav
+  JP: っく...
+  EN: Ugh...
+
+Series_Tone_Negative_002.wav
+  JP: ごめんなさい。
+  EN: I'm sorry.
+
+Series_Tone_Positive_003.wav
+  JP: わかりました。
+  EN: Understood.
+
+Series_Tone_Positive_004.wav
+  JP: まあ。
+  EN: Well.
+
+Series_Tone_Positive_007.wav
+  JP: ありがとうございます。
+  EN: Thank you.
+
+Series_Tone_Positive_010.wav
+  JP: えっ
+  EN: Huh?
+
+Series_Ultimate__VO_Suomi_Single_Ultimate_SSR_001.wav
+  JP: みんなのために。
+  EN: For all of us.
+
+Series_Up_001.wav
+  JP: はい、素晴らしい成果です。
+  EN: Yes, an excellent result.
+
+Series_Up_002.wav
+  JP: はい、がんばります。
+  EN: Yes, I’ll do my best.
+
+Series_Up_003.wav
+  JP: ありがとうございます。
+  EN: Thank you.
+
+Series_Up_004.wav
+  JP: もう以前の私とは違いますよ。
+  EN: I'm not the person I used to be anymore.
+
+Series_Up_005.wav
+  JP: うん、もっと頑張らなくちゃ。
+  EN: Yeah, gotta step it up.
+
+Series_Up_006.wav
+  JP: これで足りるのでしょうか。
+  EN: Will this be enough?
+
+Series_Up_008.wav
+  JP: トレーニングプランを改善しなくては。
+  EN: We need to improve our training plan.
+
+Series_Win__VO_Suomi_Single_Win_001.wav
+  JP: 想定通りの勝利です。本当はもう少し完璧に終わらせられたはずなんですけど。
+  EN: A victory as expected. We should have been able to finish it a bit more cleanly, though.
+
+Single_Acquire_R_001.wav
+  JP: 5,4,3,2,1……ふふっ、エルマルゴーへ来てから一年が経ちました~。し、指揮官、いつからそこに?わ、私はただ、自分でひっそりとお祝いを。
+  EN: 5, 4, 3, 2, 1... Hehe, it’s been a year since I came to El Margo. C-Commander, how long have you been standing there? I-I was just quietly celebrating by myself.
+
+Single_Acquire_SR_001.wav
+  JP: 知らないうちにたくさんの時間をあなたのそばで過ごしてたんですね。一年もの間、ご迷惑をおかけしてすみませんでした。それと、その、こんな私でも受け入れてくれてありがとうございます。これからも指揮官や他の皆さんと一緒にいたいです。
+  EN: Before I knew it, I’d spent so much time by your side. I’m sorry for all the trouble I’ve caused over the past year. And, um… thank you for accepting someone like me. I want to keep being with you, Commander, and everyone else from now on.
+
+Single_Acquire_SSR_001.wav
+  JP: 私が初めてエルモ号に乗ってから、もう一年が経ったんですね。もはやここは私の第二の家です。ありがとうございます、指揮官。ここでの一年は一日も欠かさずメンタルの中に記録しました。絶対に消したりしません。
+  EN: It’s been a year since I first boarded the Elmo. This place is my second home now. Thank you, Commander. I’ve logged every single day of this year in my memory. I’ll never delete it.
+
+Single_Anniversary_001.wav
+  JP: この一年、本当にたくさんの出来事がありましたね。ずっと一緒にいられないのが、少しだけ残念です……で、ですが、二年三年経ったとしても、指揮官が必要としてくれる限りはいつでもお手伝いしますからね。
+  EN: So much has happened this past year. It’s a little sad we can’t always be together… b-but even two or three years from now, as long as you need me, Commander, I’ll be there to help—anytime.
+
+Single_Birthday_R_001.wav
+  JP: 指揮官、誕生日おめでとうございます。プレゼントを贈りたいのですが、前に私が植えたお花を標本にしてみました。喜んでいただけると嬉しいです。
+  EN: Commander, happy birthday. I wanted to give you a present, so I prepared a botanical specimen of the flowers I planted earlier. I hope you like it.
+
+Single_Birthday_SR_001.wav
+  JP: 指揮官、昔の人々は誕生日にバースデーソングを歌うと聞いたので、私の好きなバンドにあなた専用の歌をレコーディングしてもらいました。早速聴きましょう。
+  EN: Commander, I heard people used to sing birthday songs on their birthdays, so I had my favorite band record one just for you. Let’s listen right away.
+
+Single_Birthday_SSR_001.wav
+  JP: 指揮官、少しこちらへ寄ってもらえますか? その…誕生日おめでとうございます! 実はバースデーカードを用意しておいたのですが、まだ見つけていないみたいですね。司令台の上に置いてあります。で、ですが、見るときはどうか部屋に戻ってからでお願いしますね。
+  EN: Commander, could you come over here for a moment? Uh… happy birthday! I actually prepared a birthday card, but it looks like you haven’t found it yet. It’s on the command desk. B-but please wait until you’re back in your quarters to read it.
+
+Single_Birthday_SSR_002.wav
+  JP: お誕生日おめでとうございます、指揮官。ずっと何を贈るべきか考えていたのですが、いいものが思い浮かばず……さ、最近疲れているようでしたので、肩たたき券を作ってみました。使いたいときは、いつでも呼んでくださいね。
+  EN: Happy birthday, Commander. I kept thinking about what I should give you, but nothing good came to mind... S-So since you’ve seemed tired lately, I made you a voucher for a shoulder massage. Just call me whenever you want to use it.
+
+Single_Children_001.wav
+  JP: これは…ピンク色のバブルマシーン?あの時のことを覚えていただけたのは嬉しいです。ですが、私のことまでも子供扱いするんですか?し、指揮官には是非とも頼れる大人として見てほしいです。
+  EN: Is this... a pink bubble machine? I’m glad you remembered that. But are you going to treat me like a kid too? C-Commander, I’d really like you to see me as a dependable adult.
+
+Single_Christmas_001.wav
+  JP: ずっと前も、忘れられないクリスマスを一緒に過ごしましたよね。指揮官は覚えていますか? また歌を歌ってほしい、ですか?いいですよ。今度は私の一番好きな歌なんてどうですか?
+  EN: We spent an unforgettable Christmas together long ago, didn’t we? Do you remember, Commander? Would you like me to sing again? All right. How about my favorite song this time?
+
+Single_Christmas_002.wav
+  JP: 私、指揮官と過ごす記念日の中で、クリスマスが一番好きです。はい、今年は私も歌うことになりました。来年も、再来年も、指揮官のために歌っていきたいです。
+  EN: Of all the days we celebrate together, Commander, Christmas is my favorite. Yes, this year I’ll be singing too. Next year, and the year after that, I want to keep singing for you, Commander.
+
+Single_Duanwu_001.wav
+  JP: 指揮官、手を伸ばしてもらえますか?よし、結べました。これですか?これは、あなたが以前教えてくれた平穏のご加護の付いた五色のミサンガをアップグレードしたものです。どうかあなたが末永く幸せになりますように♪
+  EN: Commander, could you hold out your hand? There, all tied. This? It’s an upgraded version of the five-colored friendship bracelet with the Blessing of Serenity you taught me about before. I hope you stay happy for a long, long time!
+
+Single_Friendliness_001.wav
+  JP: 今日のトレーニングがまだ終わっていないので、少し待ってもらえますか?
+  EN: Today's training isn't finished yet, so could you wait a moment?
+
+Single_Friendliness_002.wav
+  JP: はぁ、トレーニング終了。お待たせしました、指揮官。その、トレーニングプランにどこか改善点がないか見てもらえませんか?
+  EN: Phew, training’s over. Sorry to keep you waiting, Commander. Um, could you look over the training plan and see if there’s anything we can improve?
+
+Single_Friendliness_003.wav
+  JP: あ、指揮官、ちょうどいいところに。この依頼人の要求、少し変なんですけど、見てもらえますか?
+  EN: Oh, Commander—perfect timing. This client’s request is a bit odd; can you take a look?
+
+Single_Friendliness_004.wav
+  JP: 指揮官、さっき私のメンタル記録をうっかり任務報告と一緒に送ってしまったんですけど、どうか、いいえ、絶対に消してくださいね。え?と、特に何も書かれていませんよ?み、見るだけ無駄です。
+  EN: Commander, I accidentally sent my mental log along with the mission report just now. Please—no, you absolutely have to delete it. Uh, there’s nothing really in there anyway, s-so it’s not worth looking at.
+
+Single_Friendliness_005.wav
+  JP: 指揮官って今まで会ってきた賞金ハンターとはどこか違うんですよね……ああ、いえいえ、つまりその、すごくすごくいい人だなって話です。
+  EN: Commander, you’re kind of different from the bounty hunters I’ve met before… Ah, no—I mean, you’re just a really, really good person.
+
+Single_Friendliness_006.wav
+  JP: なんだかいろんな人に見られてるような気がします……し、指揮官、もう少し人目の少ない場所に行きませんか?
+  EN: I feel like a lot of people are watching us... C-Commander, could we go somewhere a little more private?
+
+Single_Friendliness_007.wav
+  JP: 指揮官、どこか疲れているように見えますよ。任務はひとまず置いて、今は休みましょう。もしよかったらマッサージしてあげましょうか。実は習っていたことがあるんですよ。
+  EN: Commander, you look a little tired. Let’s put the mission on hold and take a break. If you’d like, I can give you a massage—I’ve had some training.
+
+Single_Friendliness_008.wav
+  JP: 指揮官、私、システムをアップグレードした方がいいのでしょうか。最近高温状態に陥ることがしょっちゅうあるんです。それも指揮官と向かい合う時に…
+  EN: Commander, should I upgrade my systems? I’ve been overheating a lot lately. Especially when I’m face-to-face with you...
+
+Single_Friendliness_009.wav
+  JP: 指揮官が以前とは違うように見えます。え、どこか……ですか?私にもよくわかりません……
+  EN: The Commander looks different than before. Huh? In what way...? I’m not really sure myself...
+
+Single_Friendliness_010.wav
+  JP: 人にかわいいと褒められた時って、どんな対応をすればいいのでしょうか。え、微笑みながら感謝する?それだけでいいんですか?そ、そうですか。それじゃあ、ありがとうございます、指揮官。
+  EN: When someone calls you cute, how are you supposed to respond? Huh—just smile and say thanks? That’s it? O-okay. Then… thank you, Commander.
+
+Single_Friendliness_011.wav
+  JP: 指揮官、一つお聞きしたいことがあります。その、私をエルム号にもう少しだけ置いていただけないでしょうか？指揮官に、い、いえ、みなさんに大変よくしてもらったので、できるだけ恩返しがしたいんです。だめでしょうか？
+  EN: Commander, may I ask you something? Um... could you let me stay on the Elm a little longer? You—no, everyone—has treated me so well, and I want to repay that kindness as much as I can. Would that be okay?
+
+Single_Friendliness_012.wav
+  JP: 本当ですか?つまり、指揮官に評価されてると受け取っていいのでしょうか…もしそう思っていただけたのなら、エルメゴーに…わ、私の部屋を作ってもらえませんか?や、やっと言えた…
+  EN: Really? So... does that mean you value me, Commander? If so, could you ask Elmego to... b-build me a room? I-I finally said it...
+
+Single_Friendliness_013.wav
+  JP: 指揮官、任務がない時にお訪ねしてもいいでしょうか。特に大事な用があるわけではありません。ただ、あなたともっとお話がしたくて……指揮官の隣にいると、なんだか心がとても安らぐんです。指、指揮官はどうですか?
+  EN: Commander, may I come visit when you’re not on a mission? I don’t have any pressing business; I just want to talk with you more… When I’m beside you, my heart feels so at ease. H-how about you, Commander?
+
+Single_Login_001.wav
+  JP: おはようございます。今日もよろしくお願いしますね、指揮官。
+  EN: Good morning. I look forward to working with you again today, Commander.
+
+Single_MidAutumn_001.wav
+  JP: メイリンさんから聞きました。第三次大戦前、メイリンさんの故郷では、どれだけ離れていようと、この日には家族みんなで集まって団欒するんだそうです。いいですよね……。お姉様たち、無事でしょうか……？えっ、いえ、決してここを離れたいわけではなく、ただ……寂しく思えてしまって……。
+  EN: I heard it from Meilin. Before the Third World War, in her hometown, no matter how far apart they were, on this day the whole family would gather and spend time together. That sounds lovely... I wonder if my sisters are safe... Oh—no, it’s not that I want to leave here, it’s just... I can’t help feeling lonely...
+
+Single_MidAutumn_002.wav
+  JP: また皆さんと中秋節を過ごせて、本当に良かったです。今ではもう、エルム号も人形コミュニティも、私の家ですから。ね、指揮官?
+  EN: I’m really glad I got to spend the Mid-Autumn Festival with everyone again. The Elm and the Dolls’ community are my home now. Right, Commander?
+
+Single_NewYear_001.wav
+  JP: また新しい一年が来ましたね、指揮官。明けましておめでとうございます。一年の始まりといえば、今年の目標ですよね。うーん、私の目標は……100%完璧な勝利を手にすることです。指揮官はどうですか?
+  EN: Another new year has come around, Commander. Happy New Year. And with a new year come this year’s goals, right? Hmm... my goal is to achieve a 100% perfect victory. What about you, Commander?
+
+Single_NewYear_002.wav
+  JP: 明けましておめでとうございます。今年も指揮官と年を越せて嬉しいです。きっと来年も一緒に年を越せますよね。
+  EN: Happy New Year! I’m glad I could ring in the New Year with you again, Commander. We’ll ring in the next one together too, right?
+
+Single_Obon_001.wav
+  JP: メイリンさん、目を真っ赤にして飛び出していきましたけど、大丈夫なのでしょうか。あ、今日は特別な日でしたね。指揮官には大切に思っていた人はいますか？指揮官、大丈夫ですか？私、何か失礼なことを言ってしまったのでしょうか。
+  EN: Meilin ran out with her eyes all red—will she be okay? Oh, right, today’s a special day. Commander, was there someone you held dear? Commander, are you alright? Did I say something out of line?
+
+Single_Obtain_SSR_001.wav
+  JP: 雪の向こうにいた姿、あなただったんですね、指揮官。また会えて嬉しいです。
+  EN: So the figure beyond the snow was you, Commander. I’m glad to see you again.
+
+Single_Passive_SSR_001.wav
+  JP: 私を見くびらないでください。
+  EN: Do not underestimate me.
+
+Single_SpringFes_001.wav
+  JP: 指揮官、今夜は爆竹を鳴らしたり餃子を食べたり、ネズミ年越しを迎える予定があります…あっ、やることがちょっと多いですね…こんな日ですし、今は仕事を止めて仮眠でもとってはいかがですか？バレないよう、私が隠してあげますので。
+  EN: Commander, tonight we’re setting off firecrackers, eating dumplings, and ringing in the Year of the Rat… Oh—that’s a lot to do… Since it’s a day like this, how about putting work aside for now and grabbing a quick nap? I’ll cover for you so no one finds out.
+
+Single_SpringFes_002.wav
+  JP: 春節、あけましておめでとうございます。エルモ号、去年よりも賑やかですね。まだまだ盛り上がりそうですし、今のうちに休んではいかがでしょう。
+  EN: Happy Lunar New Year. The Elmo’s even livelier than last year. Looks like the festivities will keep going, so why not get some rest while you can?
+
+Single_ThanksGiving_001.wav
+  JP: あの、し、司令官、指令室に毛を半分毟られた嘴の真っ赤な鳥が入っていくのを見ませんでしたか?包丁を持ったグローザ隊長が、捕まえられなければ今晩のごちそうは抜きよ、と言っていました。それにあれはなかなか手に入らない食材なんです。
+  EN: Um, C-Commander, did you see a half-plucked bird with a bright red beak go into the command room? Captain Groza, holding a kitchen knife, said if we don’t catch it, there’s no feast tonight. Besides, that’s a pretty hard-to-come-by ingredient.
+
+Single_Title_001.wav
+  JP: ドールズフロントライン2 エクシリウム
+  EN: Girls' Frontline 2: Exilium
+
+Single_Valentine_001.wav
+  JP: 指揮官、グローザ隊長にチョコレートの作り方を教えてもらいました。ぜひ食べてもらえませんか?私からの感謝と……あ、べ、別に、今日のために用意したわけじゃありませんよ。ただ、うまく作れたのが今日だったってだけです。
+  EN: Commander, Captain Groza taught me how to make chocolate. Would you please try some? It’s my way of saying thanks, and… Ah, i-it’s not like I made it just for today or anything. They just happened to turn out well today, that’s all.
+
+Single_Valentine_002.wav
+  JP: 指揮官、こ、これを……きょ、去年、グローザさんに教えてもらったので、今年は自力で作ってみました。お、お口に合うと嬉しいです。はい、ハッピーバレンタイン♪
+  EN: Commander, th-this is... L-last year, Groza taught me, so this year I made it myself. I-I hope it suits your taste. Here—happy Valentine’s!
+
+Single_WhiteVale_001.wav
+  JP: 指揮官、今日私に何か用事はありませんか?
+
+ないですか…じゃ、じゃあ後でもう一度聞きに来ますね
+
+ん?これは…私へのお礼?あ、ありがとうございます、指揮官!私今とっても嬉しいです、本当に!
+  EN: Commander, do you need me for anything today?
+You don’t? Th-then I’ll come back and ask again later.
+Huh? This is… a thank-you gift for me? Ah, thank you, Commander! I’m so happy right now, really!
+

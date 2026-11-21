@@ -22,6 +22,7 @@
                 name="DOLLCOM-KP31"
                 portrait="data/textures/portraits/gfl_kp31.dds"
                 gender="0"
+                voicePack="Suomi-Voice"
             />
             <FOV degrees="90" distanceMeters="999" eyeRadiusMeters="1" />
             <Brain suppressionRecovery="150.0" />
@@ -62,6 +63,7 @@
                 name="DOLLCOM-PLUEDGE"
                 portrait="data/textures/portraits/gfl_pluedge.dds"
                 gender="0"
+                voicePack="Ullrid-Voice"
             />
             <FOV degrees="90" distanceMeters="999" eyeRadiusMeters="1" />
             <Brain suppressionRecovery="150.0" />
@@ -103,6 +105,7 @@
                 name="DOLLCOM-M1SUPER90"
                 portrait="data/textures/portraits/gfl_m1super90.dds"
                 gender="0"
+                voicePack="Lotta-Voice"
             />
             <FOV degrees="90" distanceMeters="999" eyeRadiusMeters="1" />
             <Brain suppressionRecovery="150.0" />
@@ -143,6 +146,7 @@
                 name="DOLLCOM-GALILARM"
                 portrait="data/textures/portraits/gfl_galilarm.dds"
                 gender="0"
+                voicePack="Littara-Voice"
             />
             <FOV degrees="90" distanceMeters="999" eyeRadiusMeters="1" />
             <Brain suppressionRecovery="150.0" />
@@ -183,6 +187,7 @@
                 name="DOLLCOM-LS26"
                 portrait="data/textures/portraits/gfl_ls26.dds"
                 gender="0"
+                voicePack="Balthilde-Voice"
             />
             <FOV degrees="90" distanceMeters="999" eyeRadiusMeters="1" />
             <Brain suppressionRecovery="150.0" />
@@ -223,6 +228,7 @@
                 name="DOLLCOM-GRAYTHORN"
                 portrait="data/textures/portraits/gfl_graythorn.dds"
                 gender="0"
+                voicePack="Phaetusa-Voice"
             />
             <FOV degrees="90" distanceMeters="999" eyeRadiusMeters="1" />
             <Brain suppressionRecovery="150.0" />

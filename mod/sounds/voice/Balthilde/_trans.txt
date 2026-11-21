@@ -1,0 +1,192 @@
+# Voice Line Translations for Balthilde
+# Generated via OpenAI (gpt-4o-transcribe + gpt-5)
+# Total files: 47
+
+Series_Attack__VO_Balthilde_Series_Tone_Positive_003.wav
+  JP: 逃げるな。
+  EN: Don't run!
+
+Series_Battle_Start__VO_Balthilde_Series_Tone_Positive_002.wav
+  JP: 了解。
+  EN: Roger.
+
+Series_Chosen_Auto__VO_Balthilde_Series_Tone_Positive_007.wav
+  JP: はい。
+  EN: Yes.
+
+Series_Chosen__VO_Balthilde_Series_Tone_Positive_006.wav
+  JP: 何ですか。
+  EN: What is it?
+
+Series_Daily_001.wav
+  JP: 口角を上げて、目を大きく開く。まだ顔が怖いですか?じゃあどうしろと……いけない、スマイルスマイル。
+  EN: Mouth corners up, eyes wide. Do I still look scary? Then what am I supposed to—No, smile, smile.
+
+Series_Daily_002.wav
+  JP: 人形コミュニティでメカニックをやるのも骨が折れますが、メイリンさんと比べればどうってことありません。
+  EN: Working as a mechanic in the Doll community is tough, but it’s no big deal compared to Ms. Meilin.
+
+Series_Daily_003.wav
+  JP: あの、本当にこんな不自由のない生活を送ってもいいのですか?一方的に施しを受けているようで納得が……
+  EN: Um, are you sure it’s okay for me to live this comfortably? It feels so one‑sided, like I’m just taking charity, and it doesn’t sit right with me…
+
+Series_Daily_004.wav
+  JP: いらないものがあれば、全部私にください。廃品には思わぬ使いどころがあるのです。
+  EN: If you’ve got anything you don’t need, give it all to me. Scrap has more uses than you’d think.
+
+Series_Daily_005.wav
+  JP: 平成都市で働いていた頃は、よくいらぬことを言って客を怒らせていました。今は客商売しなくてもいいので気が楽です。
+  EN: Back when I worked in Heisei City, I’d often say things I shouldn’t and make customers mad. Now that I don’t have to deal with customers, it’s a relief.
+
+Series_Dying__VO_Balthilde_Series_Tone_Negative_002.wav
+  JP: 一時撤退。
+  EN: Fall back for now!
+
+Series_Hit__VO_Balthilde_Single_Hit_001.wav
+  JP: 守るためには。
+  EN: To protect.
+
+Series_Hitted__VO_Balthilde_Series_HittedLast.wav
+  JP: なあ
+  EN: Hey.
+
+Series_Kill__VO_Balthilde_Single_Kill_001.wav
+  JP: 部品を回収します。
+  EN: Recovering the parts.
+
+Series_Lose__VO_Balthilde_Single_Lose_001.wav
+  JP: 次こそは。
+  EN: Next time for sure!
+
+Series_Set_Click__VO_Balthilde_Series_Tone_Positive_004.wav
+  JP: 目標は?
+  EN: What's the target?
+
+Series_Set_Fall__VO_Balthilde_Series_Tone_Positive_005.wav
+  JP: 到着。
+  EN: We’re here.
+
+Series_Skill01__VO_Balthilde_Single_Skill_001.wav
+  JP: いいパーツね。
+  EN: Nice parts.
+
+Series_Skill02__VO_Balthilde_Single_Skill_002.wav
+  JP: ぶっ壊れたいの?
+  EN: You wanna get wrecked?
+
+Series_Tone_Negative_001.wav
+  JP: やっぱり私では。
+  EN: I knew it... I’m not up to it.
+
+Series_Tone_Negative_003.wav
+  JP: 修理が必要です。
+  EN: I need repairs.
+
+Series_Tone_Positive_001.wav
+  JP: 呼びましたか?
+  EN: Did you call me?
+
+Series_Ultimate__VO_Balthilde_Single_Ultimate_SSR_001.wav
+  JP: 残骸は有効利用する。
+  EN: We'll put the wreckage to good use.
+
+Series_Up_001.wav
+  JP: これで完了ですか?
+  EN: Does that wrap it up?
+
+Series_Up_002.wav
+  JP: まずまずといったところでしょうか。
+  EN: I suppose it’s decent.
+
+Series_Up_003.wav
+  JP: この程度じゃ足りません。
+  EN: This won’t be enough.
+
+Series_Up_004.wav
+  JP: 後で改良を加えましょう。
+  EN: Let's improve it later.
+
+Series_Up_005.wav
+  JP: 悪くないですね。
+  EN: Not bad.
+
+Series_Win__VO_Balthilde_Single_Win_001.wav
+  JP: 私にも戦う力があったようです。
+  EN: It seems I had the strength to fight after all.
+
+Single_Birthday_SSR_001.wav
+  JP: その、お誕生日おめでとうございます。好きなものがわからないので、ロボットチワワを作ってみました。餌は電気で十分です。
+  EN: Uh, happy birthday. I wasn’t sure what you like, so I built a robot Chihuahua. Just feed it electricity.
+
+Single_Christmas_001.wav
+  JP: メリークリスマス。トナカイは調達できませんが、金属製のものでよければ開発してみます。
+  EN: Merry Christmas. I can’t get a reindeer, but if a metal one will do, I’ll try to build one.
+
+Single_Friendliness_001.wav
+  JP: 修理ですか。ここに置いておいてください。
+  EN: Is this for repair? Please leave it here.
+
+Single_Friendliness_002.wav
+  JP: あの小型冷蔵庫、どうでした?他に作ってほしいものがあれば教えてください。材料は廃品だからタダですし。
+  EN: How was that mini-fridge? If you want me to build anything else, let me know. The materials are just scrap, so it’s free.
+
+Single_Friendliness_003.wav
+  JP: 昨日ドライヤーを探し回っていたそうじゃないですか。新しいの作りましたよ。
+  EN: Weren’t you looking all over for a hair dryer yesterday? I made a new one.
+
+Single_Friendliness_004.wav
+  JP: 健康には気をつけてください。あなたの体までは治せませんよ。
+  EN: Please take care of your health. I can’t repair your body.
+
+Single_Friendliness_005.wav
+  JP: あの、今日もお会いできてうれし……いや、何を言ってるんだ私は。
+  EN: Um, I’m pleased to see you again today—no, what am I even saying?
+
+Single_Friendliness_006.wav
+  JP: メンテナンス?自分でできます。とはいえ、あなたにしてもらうのも悪くないですね。
+  EN: Maintenance? I can handle it myself. Still, I wouldn’t mind you doing it.
+
+Single_Friendliness_007.wav
+  JP: 最近丸くなったですか？それは、あなたに嫌われるのは嫌ですし。
+  EN: Have you mellowed out lately? I just don’t want you to hate me.
+
+Single_Friendliness_008.wav
+  JP: 休憩室よりあなたに近い場所はどこでしょうね。デスクの下?ハンガー?どこへでも行きますよ。
+  EN: Where’s closer to you than the break room? Under your desk? The hangar? I’ll go anywhere.
+
+Single_Login_001.wav
+  JP: 何しに来たんですか?いや、私にできることがあれば何でも言ってください。
+  EN: What brings you here? No—if there’s anything I can do, just say the word.
+
+Single_MidAutumn_001.wav
+  JP: 今日は旦那の日だそうですね。今あなたといるということは、私も家族として認められたのですね。ありがとうございます。
+  EN: I hear today is Husband Appreciation Day. Being here with you means I’ve been recognized as family as well. Thank you.
+
+Single_NewYear_001.wav
+  JP: 今までは祝日など気にも留めていませんでしたが、あなたがいる以上は。さあ、どこに行きますか?
+  EN: I never used to care about holidays, but now that you’re here... So, where shall we go?
+
+Single_Obtain_SSR_001.wav
+  JP: あなたにとってのゴミは、私からすれば宝の山です。
+  EN: What you call trash is a treasure trove to me.
+
+Single_Passive_SSR_001.wav
+  JP: メンテナンス完了。
+  EN: Maintenance complete.
+
+Single_SpringFes_001.wav
+  JP: 明けましておめでとうございます。私とあなた、どっちがお年玉を渡す側ですか?
+  EN: Happy New Year. Which of us is giving out the New Year’s money?
+
+Single_Title_001.wav
+  JP: ドールズフロントライン2 エクシリウム
+  EN: Girls' Frontline 2: Exilium
+
+Single_Valentine_001.wav
+  JP: これは私が作ったチタン合金チョコです。普通のチョコは食べたらなくなりますが、これなら百年経ってもなくなりません!
+  EN: This is the titanium-alloy chocolate I made. Regular chocolate’s gone once you eat it, but this stuff will still be around a hundred years from now!
+
+VO_Balthilde.wav
+  JP: 口角を上げて、目を大きく開く。まだ顔が怖いですか?じゃあどうしろと……いけない。スマイル、スマイル。
+  EN: Turn up the corners of my mouth, open my eyes wide. Do I still look scary? Then what am I supposed to— No. Smile. Smile.
+

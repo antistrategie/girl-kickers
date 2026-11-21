@@ -1,0 +1,948 @@
+<Sounds>
+  <Pack name="Suomi-Voice" channel="voice">
+    <Sound ID="VOX_DYING">
+      <Path name="data/sounds/voice/Suomi/Series_Hitted__VO_Suomi_Series_HittedLast.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FLASH">
+      <Path name="data/sounds/voice/Suomi/Series_Skill02__VO_Suomi_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FRAG">
+      <Path name="data/sounds/voice/Suomi/Series_Ultimate__VO_Suomi_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_LAUNCHER">
+      <Path name="data/sounds/voice/Suomi/Series_Ultimate__VO_Suomi_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_MOLOTOV"></Sound>
+    <Sound ID="VOX_GEAR_ROCKET">
+      <Path name="data/sounds/voice/Suomi/Series_Ultimate__VO_Suomi_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_SMOKE"></Sound>
+    <Sound ID="VOX_GEAR_STINGER"></Sound>
+    <Sound ID="VOX_INJURED">
+      <Path name="data/sounds/voice/Suomi/Series_Hitted__VO_Suomi_Series_HittedLast.wav" />
+      <Path name="data/sounds/voice/Suomi/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD">
+      <Path name="data/sounds/voice/Suomi/Series_Up_006.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD_PUMP"></Sound>
+    <Sound ID="VOX_TRPR_BOMB_DEFUSING">
+      <Path name="data/sounds/voice/Suomi/Series_Up_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BOMB_LOCATED">
+      <Path name="data/sounds/voice/Suomi/Series_Tone_Positive_004.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CAN_I_SHOOT"></Sound>
+    <Sound ID="VOX_TRPR_CANT"></Sound>
+    <Sound ID="VOX_TRPR_CIV_DOWN">
+      <Path name="data/sounds/voice/Suomi/Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CLEAR">
+      <Path name="data/sounds/voice/Suomi/Series_Kill__VO_Suomi_Single_Kill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_COME"></Sound>
+    <Sound ID="VOX_TRPR_DONE_HERE">
+      <Path name="data/sounds/voice/Suomi/Series_Win__VO_Suomi_Single_Win_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EVAC">
+      <Path name="data/sounds/voice/Suomi/Series_Set_Fall__VO_Suomi_Series_Up_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYES_HOSTAGE">
+      <Path name="data/sounds/voice/Suomi/Series_Set_Click__VO_Suomi_Series_Tone_Positive_009.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET">
+      <Path name="data/sounds/voice/Suomi/Series_Chosen_Auto__VO_Suomi_Series_Tone_Positive_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET_QUIET">
+      <Path name="data/sounds/voice/Suomi/Series_Chosen_Auto__VO_Suomi_Series_Tone_Positive_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_FREEZE">
+      <Path name="data/sounds/voice/Suomi/Series_Hit__VO_Suomi_Single_Hit_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_PLACE">
+      <Path name="data/sounds/voice/Suomi/Series_Skill01__VO_Suomi_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_RDY"></Sound>
+    <Sound ID="VOX_TRPR_GETDOWN"></Sound>
+    <Sound ID="VOX_TRPR_GO_GO_GO">
+      <Path name="data/sounds/voice/Suomi/Series_Up_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GO_LOUD"></Sound>
+    <Sound ID="VOX_TRPR_HANDCUFF"></Sound>
+    <Sound ID="VOX_TRPR_HOLDING">
+      <Path name="data/sounds/voice/Suomi/Series_Battle_Start__VO_Suomi_Series_Hit__VO_Suomi_Series_Tone_Positive_008.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_DOWN">
+      <Path name="data/sounds/voice/Suomi/Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_SEC">
+      <Path name="data/sounds/voice/Suomi/Series_Cancel__VO_Suomi_Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HVT_RUNNING">
+      <Path name="data/sounds/voice/Suomi/Series_Chosen_Auto__VO_Suomi_Series_Tone_Positive_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGOFF"></Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGON"></Sound>
+    <Sound ID="VOX_TRPR_MANDOWN">
+      <Path name="data/sounds/voice/Suomi/Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_MATCHSPEEDON"></Sound>
+    <Sound ID="VOX_TRPR_MOVING">
+      <Path name="data/sounds/voice/Suomi/Series_Up_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_NOTANGOS"></Sound>
+    <Sound ID="VOX_TRPR_ONTARGET">
+      <Path name="data/sounds/voice/Suomi/Series_Skill01__VO_Suomi_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ON_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_ON_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_ON_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_ON_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_ORDERS">
+      <Path name="data/sounds/voice/Suomi/Series_Battle_Start__VO_Suomi_Series_Tone_Positive_008.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_PASS_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_PASS_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_PASS_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_PASS_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_PINNED_DOWN">
+      <Path name="data/sounds/voice/Suomi/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_PUMPUP">
+      <Path name="data/sounds/voice/Suomi/Series_Skill02__VO_Suomi_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ROGER">
+      <Path name="data/sounds/voice/Suomi/Series_Tone_Positive_003.wav" />
+      <Path name="data/sounds/voice/Suomi/Series_Set_Fall__VO_Suomi_Series_Up_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTOFF"></Sound>
+    <Sound ID="VOX_TRPR_SILENTON"></Sound>
+    <Sound ID="VOX_TRPR_SUSP_SEC"></Sound>
+    <Sound ID="VOX_TRPR_TANGODOWN">
+      <Path name="data/sounds/voice/Suomi/Series_Kill__VO_Suomi_Single_Kill_001.wav" />
+      <Path name="data/sounds/voice/Suomi/Single_Passive_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TANGOS">
+      <Path name="data/sounds/voice/Suomi/Series_Chosen_Auto__VO_Suomi_Series_Tone_Positive_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TARGET_SEC">
+      <Path name="data/sounds/voice/Suomi/Series_Up_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TIME_TO_GO">
+      <Path name="data/sounds/voice/Suomi/Series_Set_Fall__VO_Suomi_Series_Up_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_VIP_DEAD">
+      <Path name="data/sounds/voice/Suomi/Series_Lose__VO_Suomi_Single_Lose_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_WAIT"></Sound>
+    <Sound ID="VOX_WARN_GRENADE">
+      <Path name="data/sounds/voice/Suomi/Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_WARN_RPG">
+      <Path name="data/sounds/voice/Suomi/Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BREACHING_DOOR"></Sound>
+    <Sound ID="VOX_TRPR_COMPROMISED"></Sound>
+    <Sound ID="VOX_TRPR_DISGUISED"></Sound>
+  </Pack>
+
+<Pack name="Ullrid-Voice" channel="voice">
+    <Sound ID="VOX_DYING">
+      <Path name="data/sounds/voice/Ullrid/Series_Hitted.wav" />
+    </Sound>
+    <Sound ID="VOX_INJURED">
+      <Path name="data/sounds/voice/Ullrid/Series_Hitted.wav" />
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD">
+      <Path name="data/sounds/voice/Ullrid/Single_Passive_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD_PUMP">
+      <Path name="data/sounds/voice/Ullrid/Series_Up_002.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FLASH">
+      <Path name="data/sounds/voice/Ullrid/Series_Skill01__VO_Ullrid_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FRAG">
+      <Path name="data/sounds/voice/Ullrid/Series_Ultimate__VO_Ullrid_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_SMOKE">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_008.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_MOLOTOV">
+      <Path name="data/sounds/voice/Ullrid/Series_Ultimate__VO_Ullrid_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_LAUNCHER">
+      <Path name="data/sounds/voice/Ullrid/Series_Ultimate__VO_Ullrid_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_ROCKET">
+      <Path name="data/sounds/voice/Ullrid/Series_Ultimate__VO_Ullrid_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_STINGER">
+      <Path name="data/sounds/voice/Ullrid/Series_Skill02__VO_Ullrid_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_WARN_GRENADE">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_WARN_RPG">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_MOVING">
+      <Path name="data/sounds/voice/Ullrid/Series_Up_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GO_GO_GO">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_COME"></Sound>
+    <Sound ID="VOX_TRPR_WAIT">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GETDOWN">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_008.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGON"></Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGOFF"></Sound>
+    <Sound ID="VOX_TRPR_MATCHSPEEDON"></Sound>
+    <Sound ID="VOX_TRPR_GO_LOUD"></Sound>
+    <Sound ID="VOX_TRPR_TIME_TO_GO">
+      <Path name="data/sounds/voice/Ullrid/Series_Up_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TANGOS">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_NOTANGOS"></Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET_QUIET">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ONTARGET">
+      <Path name="data/sounds/voice/Ullrid/Series_Hit__VO_Ullrid_Single_Hit_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HVT_RUNNING">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CAN_I_SHOOT"></Sound>
+    <Sound ID="VOX_TRPR_CANT"></Sound>
+    <Sound ID="VOX_TRPR_PINNED_DOWN">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ROGER">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_003.wav" />
+      <Path name="data/sounds/voice/Ullrid/Series_Hit__VO_Ullrid_Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ORDERS">
+      <Path name="data/sounds/voice/Ullrid/Series_Hit__VO_Ullrid_Series_Tone_Positive_009.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CLEAR">
+      <Path name="data/sounds/voice/Ullrid/Series_Up_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_PUMPUP">
+      <Path name="data/sounds/voice/Ullrid/Series_Up_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTON">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTOFF">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TANGODOWN">
+      <Path name="data/sounds/voice/Ullrid/Series_Kill__VO_Ullrid_Single_Kill_001.wav" />
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_MANDOWN">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_FREEZE"></Sound>
+    <Sound ID="VOX_TRPR_HANDCUFF"></Sound>
+    <Sound ID="VOX_TRPR_EYES_HOSTAGE">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_SEC">
+      <Path name="data/sounds/voice/Ullrid/Series_Up_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SUSP_SEC"></Sound>
+    <Sound ID="VOX_TRPR_HOLDING">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Positive_009.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_DOWN">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CIV_DOWN">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_VIP_DEAD">
+      <Path name="data/sounds/voice/Ullrid/Series_Lose__VO_Ullrid_Single_Lose_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BOMB_LOCATED">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BOMB_DEFUSING">
+      <Path name="data/sounds/voice/Ullrid/Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BREACHING_DOOR"></Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_PLACE">
+      <Path name="data/sounds/voice/Ullrid/Series_Skill02__VO_Ullrid_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_RDY"></Sound>
+    <Sound ID="VOX_TRPR_DISGUISED"></Sound>
+    <Sound ID="VOX_TRPR_COMPROMISED"></Sound>
+    <Sound ID="VOX_TRPR_DONE_HERE">
+      <Path name="data/sounds/voice/Ullrid/Series_Win__VO_Ullrid_Single_Win_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EVAC">
+      <Path name="data/sounds/voice/Ullrid/Series_Up_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ON_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_ON_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_ON_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_ON_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_PASS_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_PASS_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_PASS_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_PASS_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_TARGET_SEC">
+      <Path name="data/sounds/voice/Ullrid/Series_Up_008.wav" />
+    </Sound>
+</Pack>
+
+<Pack name="Lotta-Voice" channel="voice">
+    <Sound ID="VOX_DYING">
+      <Path name="data/sounds/voice/Lotta/Series_Hitted.wav" />
+    </Sound>
+    <Sound ID="VOX_INJURED">
+      <Path name="data/sounds/voice/Lotta/Series_Hitted.wav" />
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD">
+      <Path name="data/sounds/voice/Lotta/Series_Skill02__VO_Lotta_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD_PUMP">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_009.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FLASH">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_004.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FRAG">
+      <Path name="data/sounds/voice/Lotta/Series_Ultimate__VO_Lotta_Single_Ultimate_SR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_SMOKE">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_MOLOTOV">
+      <Path name="data/sounds/voice/Lotta/Series_Hit__VO_Lotta_Series_Tone_Positive_007.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_LAUNCHER">
+      <Path name="data/sounds/voice/Lotta/Series_Ultimate__VO_Lotta_Single_Ultimate_SR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_ROCKET">
+      <Path name="data/sounds/voice/Lotta/Series_Ultimate__VO_Lotta_Single_Ultimate_SR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_STINGER">
+      <Path name="data/sounds/voice/Lotta/Series_Skill02__VO_Lotta_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_WARN_GRENADE">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_WARN_RPG">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_MOVING">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GO_GO_GO">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_004.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_COME">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_WAIT">
+      <Path name="data/sounds/voice/Lotta/Series_Skill01__VO_Lotta_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GETDOWN"></Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGON"></Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGOFF"></Sound>
+    <Sound ID="VOX_TRPR_MATCHSPEEDON"></Sound>
+    <Sound ID="VOX_TRPR_GO_LOUD"></Sound>
+    <Sound ID="VOX_TRPR_TIME_TO_GO">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TANGOS">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_NOTANGOS"></Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET_QUIET">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ONTARGET">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HVT_RUNNING">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CAN_I_SHOOT"></Sound>
+    <Sound ID="VOX_TRPR_CANT"></Sound>
+    <Sound ID="VOX_TRPR_PINNED_DOWN">
+      <Path name="data/sounds/voice/Lotta/Series_Up_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ROGER">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_008.wav" />
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ORDERS">
+      <Path name="data/sounds/voice/Lotta/Series_Up_008.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CLEAR">
+      <Path name="data/sounds/voice/Lotta/Series_Up_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_PUMPUP">
+      <Path name="data/sounds/voice/Lotta/Series_Up_004.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTON">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTOFF">
+      <Path name="data/sounds/voice/Lotta/Series_Up_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TANGODOWN">
+      <Path name="data/sounds/voice/Lotta/Series_Kill__VO_Lotta_Single_Kill_001.wav" />
+      <Path name="data/sounds/voice/Lotta/Series_Hit__VO_Lotta_Single_Hit_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_MANDOWN">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_FREEZE">
+      <Path name="data/sounds/voice/Lotta/Series_Skill01__VO_Lotta_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HANDCUFF"></Sound>
+    <Sound ID="VOX_TRPR_EYES_HOSTAGE">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_SEC">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SUSP_SEC"></Sound>
+    <Sound ID="VOX_TRPR_HOLDING">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_DOWN">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CIV_DOWN">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_VIP_DEAD">
+      <Path name="data/sounds/voice/Lotta/Series_Lose__VO_Lotta_Single_Lose_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BOMB_LOCATED">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BOMB_DEFUSING">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BREACHING_DOOR"></Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_PLACE">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_RDY">
+      <Path name="data/sounds/voice/Lotta/Series_Skill02__VO_Lotta_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_DISGUISED"></Sound>
+    <Sound ID="VOX_TRPR_COMPROMISED"></Sound>
+    <Sound ID="VOX_TRPR_DONE_HERE">
+      <Path name="data/sounds/voice/Lotta/Series_Win__VO_Lotta_Single_Win_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EVAC">
+      <Path name="data/sounds/voice/Lotta/Series_Hit__VO_Lotta_Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ON_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_ON_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_ON_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_ON_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_PASS_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_PASS_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_PASS_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_PASS_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_TARGET_SEC">
+      <Path name="data/sounds/voice/Lotta/Series_Tone_Positive_009.wav" />
+    </Sound>
+</Pack>
+
+<Pack name="Littara-Voice" channel="voice">
+    <Sound ID="VOX_DYING">
+      <Path name="data/sounds/voice/Littara/Series_Die__VO_Littara_Series_Dying__VO_Littara_Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FLASH">
+      <Path name="data/sounds/voice/Littara/Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FRAG">
+      <Path name="data/sounds/voice/Littara/Series_Skill02__VO_Littara_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_LAUNCHER">
+      <Path name="data/sounds/voice/Littara/Series_Ultimate__VO_Littara_Single_Ultimate_SR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_MOLOTOV">
+      <Path name="data/sounds/voice/Littara/Series_Battle_NormalKill__VO_Littara_Series_Hit__VO_Littara_Single_Hit_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_ROCKET">
+      <Path name="data/sounds/voice/Littara/Series_Ultimate__VO_Littara_Single_Ultimate_SR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_SMOKE">
+      <Path name="data/sounds/voice/Littara/Series_Skill01__VO_Littara_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_STINGER">
+      <Path name="data/sounds/voice/Littara/Series_Skill01__VO_Littara_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_INJURED">
+      <Path name="data/sounds/voice/Littara/Series_Die__VO_Littara_Series_Dying__VO_Littara_Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD_PUMP">
+      <Path name="data/sounds/voice/Littara/Series_Up_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BOMB_DEFUSING">
+      <Path name="data/sounds/voice/Littara/Series_Up_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BOMB_LOCATED">
+      <Path name="data/sounds/voice/Littara/Series_SkillPatk02__VO_Littara_Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CANT"></Sound>
+    <Sound ID="VOX_TRPR_CAN_I_SHOOT"></Sound>
+    <Sound ID="VOX_TRPR_CIV_DOWN">
+      <Path name="data/sounds/voice/Littara/Series_Lose__VO_Littara_Single_Lose_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CLEAR">
+      <Path name="data/sounds/voice/Littara/Series_Up_008.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_COME">
+      <Path name="data/sounds/voice/Littara/Series_Tone_Positive_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_DONE_HERE">
+      <Path name="data/sounds/voice/Littara/Series_Win__VO_Littara_Single_Win_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EVAC">
+      <Path name="data/sounds/voice/Littara/Series_Hit__VO_Littara_Series_Tone_Positive_009.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYES_HOSTAGE">
+      <Path name="data/sounds/voice/Littara/Series_SkillPatk03__VO_Littara_Series_Tone_Positive_005__VO_Littara_Series_Ultimate.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET">
+      <Path name="data/sounds/voice/Littara/Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET_QUIET">
+      <Path name="data/sounds/voice/Littara/Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_FREEZE">
+      <Path name="data/sounds/voice/Littara/Series_SkillPatk03__VO_Littara_Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_PLACE">
+      <Path name="data/sounds/voice/Littara/Series_Up_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_RDY"></Sound>
+    <Sound ID="VOX_TRPR_GETDOWN"></Sound>
+    <Sound ID="VOX_TRPR_GO_GO_GO">
+      <Path name="data/sounds/voice/Littara/Series_Skill02__VO_Littara_Series_SkillPatk03__VO_Littara_Series_Tone_Positive_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GO_LOUD"></Sound>
+    <Sound ID="VOX_TRPR_HANDCUFF"></Sound>
+    <Sound ID="VOX_TRPR_HOLDING">
+      <Path name="data/sounds/voice/Littara/Series_Skill02__VO_Littara_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_DOWN">
+      <Path name="data/sounds/voice/Littara/Series_Lose__VO_Littara_Single_Lose_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_SEC">
+      <Path name="data/sounds/voice/Littara/Series_Up_008.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HVT_RUNNING">
+      <Path name="data/sounds/voice/Littara/Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGOFF"></Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGON"></Sound>
+    <Sound ID="VOX_TRPR_MANDOWN">
+      <Path name="data/sounds/voice/Littara/Series_Lose__VO_Littara_Single_Lose_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_MATCHSPEEDON"></Sound>
+    <Sound ID="VOX_TRPR_MOVING">
+      <Path name="data/sounds/voice/Littara/Series_Tone_Positive_009.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_NOTANGOS"></Sound>
+    <Sound ID="VOX_TRPR_ONTARGET">
+      <Path name="data/sounds/voice/Littara/Series_Tone_Positive_004.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ON_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_ON_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_ON_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_ON_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_ORDERS">
+      <Path name="data/sounds/voice/Littara/Series_Tone_Positive_004.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_PASS_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_PASS_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_PASS_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_PASS_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_PINNED_DOWN"></Sound>
+    <Sound ID="VOX_TRPR_PUMPUP">
+      <Path name="data/sounds/voice/Littara/Single_Login_001.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD">
+      <Path name="data/sounds/voice/Littara/Series_Up_004.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ROGER">
+      <Path name="data/sounds/voice/Littara/Series_Chosen__VO_Littara_Series_Tone_Positive_008.wav" />
+      <Path name="data/sounds/voice/Littara/Series_Set_Fall__VO_Littara_Series_Tone_Positive_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTOFF">
+      <Path name="data/sounds/voice/Littara/Series_Tone_Positive_009.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTON">
+      <Path name="data/sounds/voice/Littara/Series_Up_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SUSP_SEC"></Sound>
+    <Sound ID="VOX_TRPR_TANGODOWN">
+      <Path name="data/sounds/voice/Littara/Series_Kill__VO_Littara_Single_Kill_001.wav" />
+      <Path name="data/sounds/voice/Littara/Series_Tone_Positive_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TANGOS">
+      <Path name="data/sounds/voice/Littara/Series_SkillPatk02__VO_Littara_Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TARGET_SEC">
+      <Path name="data/sounds/voice/Littara/Series_Chosen_Auto__VO_Littara_Series_Up_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TIME_TO_GO">
+      <Path name="data/sounds/voice/Littara/Series_Tone_Positive_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_VIP_DEAD">
+      <Path name="data/sounds/voice/Littara/Series_Lose__VO_Littara_Single_Lose_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_WAIT"></Sound>
+    <Sound ID="VOX_WARN_GRENADE">
+      <Path name="data/sounds/voice/Littara/Series_Battle_Start__VO_Littara_Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_WARN_RPG">
+      <Path name="data/sounds/voice/Littara/Series_SkillPatk01__VO_Littara_Series_Tone_Positive_010.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BREACHING_DOOR"></Sound>
+    <Sound ID="VOX_TRPR_COMPROMISED"></Sound>
+    <Sound ID="VOX_TRPR_DISGUISED"></Sound>
+</Pack>
+
+<Pack name="Balthilde-Voice" channel="voice">
+    <Sound ID="VOX_DYING">
+      <Path name="data/sounds/voice/Balthilde/Series_Hitted__VO_Balthilde_Series_HittedLast.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FLASH">
+      <Path name="data/sounds/voice/Balthilde/Series_Attack__VO_Balthilde_Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FRAG">
+      <Path name="data/sounds/voice/Balthilde/Series_Skill02__VO_Balthilde_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_LAUNCHER">
+      <Path name="data/sounds/voice/Balthilde/Series_Ultimate__VO_Balthilde_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_MOLOTOV">
+      <Path name="data/sounds/voice/Balthilde/Series_Ultimate__VO_Balthilde_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_ROCKET">
+      <Path name="data/sounds/voice/Balthilde/Series_Ultimate__VO_Balthilde_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_SMOKE">
+      <Path name="data/sounds/voice/Balthilde/Series_Hit__VO_Balthilde_Single_Hit_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_STINGER">
+      <Path name="data/sounds/voice/Balthilde/Series_Skill01__VO_Balthilde_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_INJURED">
+      <Path name="data/sounds/voice/Balthilde/Series_Hitted__VO_Balthilde_Series_HittedLast.wav" />
+      <Path name="data/sounds/voice/Balthilde/Series_Tone_Negative_003.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD_PUMP">
+      <Path name="data/sounds/voice/Balthilde/Single_Passive_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BOMB_DEFUSING">
+      <Path name="data/sounds/voice/Balthilde/Series_Skill01__VO_Balthilde_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BOMB_LOCATED">
+      <Path name="data/sounds/voice/Balthilde/Series_Chosen__VO_Balthilde_Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CANT"></Sound>
+    <Sound ID="VOX_TRPR_CAN_I_SHOOT"></Sound>
+    <Sound ID="VOX_TRPR_CIV_DOWN">
+      <Path name="data/sounds/voice/Balthilde/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CLEAR">
+      <Path name="data/sounds/voice/Balthilde/Series_Up_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_COME"></Sound>
+    <Sound ID="VOX_TRPR_DONE_HERE">
+      <Path name="data/sounds/voice/Balthilde/Series_Win__VO_Balthilde_Single_Win_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EVAC"></Sound>
+    <Sound ID="VOX_TRPR_EYES_HOSTAGE">
+      <Path name="data/sounds/voice/Balthilde/Series_Chosen__VO_Balthilde_Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET"></Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET_QUIET"></Sound>
+    <Sound ID="VOX_TRPR_FREEZE">
+      <Path name="data/sounds/voice/Balthilde/Series_Attack__VO_Balthilde_Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_PLACE">
+      <Path name="data/sounds/voice/Balthilde/Series_Skill01__VO_Balthilde_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_RDY"></Sound>
+    <Sound ID="VOX_TRPR_GETDOWN"></Sound>
+    <Sound ID="VOX_TRPR_GO_GO_GO">
+      <Path name="data/sounds/voice/Balthilde/Series_Battle_Start__VO_Balthilde_Series_Tone_Positive_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GO_LOUD"></Sound>
+    <Sound ID="VOX_TRPR_HANDCUFF"></Sound>
+    <Sound ID="VOX_TRPR_HOLDING">
+      <Path name="data/sounds/voice/Balthilde/Series_Hit__VO_Balthilde_Single_Hit_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_DOWN">
+      <Path name="data/sounds/voice/Balthilde/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_SEC">
+      <Path name="data/sounds/voice/Balthilde/Series_Up_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HVT_RUNNING">
+      <Path name="data/sounds/voice/Balthilde/Series_Attack__VO_Balthilde_Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGOFF">
+      <Path name="data/sounds/voice/Balthilde/Series_Dying__VO_Balthilde_Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGON"></Sound>
+    <Sound ID="VOX_TRPR_MANDOWN">
+      <Path name="data/sounds/voice/Balthilde/Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_MATCHSPEEDON"></Sound>
+    <Sound ID="VOX_TRPR_MOVING">
+      <Path name="data/sounds/voice/Balthilde/Series_Set_Fall__VO_Balthilde_Series_Tone_Positive_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_NOTANGOS"></Sound>
+    <Sound ID="VOX_TRPR_ONTARGET">
+      <Path name="data/sounds/voice/Balthilde/Series_Chosen_Auto__VO_Balthilde_Series_Tone_Positive_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ON_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_ON_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_ON_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_ON_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_ORDERS">
+      <Path name="data/sounds/voice/Balthilde/Series_Set_Click__VO_Balthilde_Series_Tone_Positive_004.wav" />
+      <Path name="data/sounds/voice/Balthilde/Series_Tone_Positive_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_PASS_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_PASS_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_PASS_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_PASS_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_PINNED_DOWN">
+      <Path name="data/sounds/voice/Balthilde/Series_Up_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_PUMPUP">
+      <Path name="data/sounds/voice/Balthilde/Series_Skill02__VO_Balthilde_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD">
+      <Path name="data/sounds/voice/Balthilde/Single_Passive_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ROGER">
+      <Path name="data/sounds/voice/Balthilde/Series_Battle_Start__VO_Balthilde_Series_Tone_Positive_002.wav" />
+      <Path name="data/sounds/voice/Balthilde/Series_Chosen_Auto__VO_Balthilde_Series_Tone_Positive_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTOFF">
+      <Path name="data/sounds/voice/Balthilde/Series_Battle_Start__VO_Balthilde_Series_Tone_Positive_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTON">
+      <Path name="data/sounds/voice/Balthilde/Series_Chosen_Auto__VO_Balthilde_Series_Tone_Positive_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SUSP_SEC"></Sound>
+    <Sound ID="VOX_TRPR_TANGODOWN">
+      <Path name="data/sounds/voice/Balthilde/Series_Kill__VO_Balthilde_Single_Kill_001.wav" />
+      <Path name="data/sounds/voice/Balthilde/Series_Up_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TANGOS"></Sound>
+    <Sound ID="VOX_TRPR_TARGET_SEC">
+      <Path name="data/sounds/voice/Balthilde/Series_Up_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TIME_TO_GO">
+      <Path name="data/sounds/voice/Balthilde/Series_Up_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_VIP_DEAD">
+      <Path name="data/sounds/voice/Balthilde/Series_Lose__VO_Balthilde_Single_Lose_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_WAIT"></Sound>
+    <Sound ID="VOX_WARN_GRENADE">
+      <Path name="data/sounds/voice/Balthilde/Series_Dying__VO_Balthilde_Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_WARN_RPG">
+      <Path name="data/sounds/voice/Balthilde/Series_Dying__VO_Balthilde_Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BREACHING_DOOR"></Sound>
+    <Sound ID="VOX_TRPR_COMPROMISED"></Sound>
+    <Sound ID="VOX_TRPR_DISGUISED"></Sound>
+</Pack>
+
+  <Pack name="Phaetusa-Voice" channel="voice">
+    <Sound ID="VOX_DYING">
+      <Path name="data/sounds/voice/Phaetusa/Series_Die__VO_Phaetusa_Series_Tone_Negative_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FLASH">
+      <Path name="data/sounds/voice/Phaetusa/Series_Skill01__VO_Phaetusa_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_FRAG">
+      <Path name="data/sounds/voice/Phaetusa/Series_Ultimate__VO_Phaetusa_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_LAUNCHER">
+      <Path name="data/sounds/voice/Phaetusa/Series_Ultimate__VO_Phaetusa_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_MOLOTOV">
+      <Path name="data/sounds/voice/Phaetusa/Series_Skill02__VO_Phaetusa_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_ROCKET">
+      <Path name="data/sounds/voice/Phaetusa/Series_Ultimate__VO_Phaetusa_Single_Ultimate_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_SMOKE">
+      <Path name="data/sounds/voice/Phaetusa/Series_Skill01__VO_Phaetusa_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_GEAR_STINGER">
+      <Path name="data/sounds/voice/Phaetusa/Series_Skill02__VO_Phaetusa_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_INJURED">
+      <Path name="data/sounds/voice/Phaetusa/Series_Hitted__VO_Phaetusa_Series_HittedLast.wav" />
+      <Path name="data/sounds/voice/Phaetusa/Series_Shield_Broken__VO_Phaetusa_Series_Tone_Negative_003.wav" />
+      <Path name="data/sounds/voice/Phaetusa/Series_Dying__VO_Phaetusa_Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD_PUMP">
+      <Path name="data/sounds/voice/Phaetusa/Series_Chosen__VO_Phaetusa_Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BOMB_DEFUSING"></Sound>
+    <Sound ID="VOX_TRPR_BOMB_LOCATED"></Sound>
+    <Sound ID="VOX_TRPR_CANT"></Sound>
+    <Sound ID="VOX_TRPR_CAN_I_SHOOT"></Sound>
+    <Sound ID="VOX_TRPR_CIV_DOWN">
+      <Path name="data/sounds/voice/Phaetusa/Series_Shield_Broken__VO_Phaetusa_Series_Tone_Negative_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_CLEAR">
+      <Path name="data/sounds/voice/Phaetusa/Series_Up_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_COME"></Sound>
+    <Sound ID="VOX_TRPR_DONE_HERE">
+      <Path name="data/sounds/voice/Phaetusa/Series_Win__VO_Phaetusa_Single_Win_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EVAC">
+      <Path name="data/sounds/voice/Phaetusa/Series_Attack__VO_Phaetusa_Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYES_HOSTAGE">
+      <Path name="data/sounds/voice/Phaetusa/Series_Up_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET">
+      <Path name="data/sounds/voice/Phaetusa/Series_Hit__VO_Phaetusa_Single_Hit_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_EYESONTARGET_QUIET">
+      <Path name="data/sounds/voice/Phaetusa/Series_Hit__VO_Phaetusa_Single_Hit_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_FREEZE"></Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_PLACE">
+      <Path name="data/sounds/voice/Phaetusa/Series_Skill01__VO_Phaetusa_Single_Skill_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GEAR_CHARGE_RDY"></Sound>
+    <Sound ID="VOX_TRPR_GETDOWN"></Sound>
+    <Sound ID="VOX_TRPR_GO_GO_GO">
+      <Path name="data/sounds/voice/Phaetusa/Series_Attack__VO_Phaetusa_Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_GO_LOUD">
+      <Path name="data/sounds/voice/Phaetusa/Series_Battle_Start__VO_Phaetusa_Series_Tone_Positive_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HANDCUFF"></Sound>
+    <Sound ID="VOX_TRPR_HOLDING">
+      <Path name="data/sounds/voice/Phaetusa/Series_Up_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_DOWN">
+      <Path name="data/sounds/voice/Phaetusa/Series_Shield_Broken__VO_Phaetusa_Series_Tone_Negative_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HOST_SEC">
+      <Path name="data/sounds/voice/Phaetusa/Series_Up_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_HVT_RUNNING">
+      <Path name="data/sounds/voice/Phaetusa/Series_Hit__VO_Phaetusa_Single_Hit_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGOFF"></Sound>
+    <Sound ID="VOX_TRPR_KEEPMOVINGON"></Sound>
+    <Sound ID="VOX_TRPR_MANDOWN">
+      <Path name="data/sounds/voice/Phaetusa/Series_Shield_Broken__VO_Phaetusa_Series_Tone_Negative_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_MATCHSPEEDON"></Sound>
+    <Sound ID="VOX_TRPR_MOVING">
+      <Path name="data/sounds/voice/Phaetusa/Series_Set_Fall__VO_Phaetusa_Series_Tone_Positive_005.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_NOTANGOS"></Sound>
+    <Sound ID="VOX_TRPR_ONTARGET">
+      <Path name="data/sounds/voice/Phaetusa/Series_Hit__VO_Phaetusa_Single_Hit_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ON_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_ON_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_ON_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_ON_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_ORDERS">
+      <Path name="data/sounds/voice/Phaetusa/Series_Up_004.wav" />
+      <Path name="data/sounds/voice/Phaetusa/Series_Chosen_Auto__VO_Phaetusa_Series_Tone_Positive_007.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_PASS_ALPHA"></Sound>
+    <Sound ID="VOX_TRPR_PASS_BRAVO"></Sound>
+    <Sound ID="VOX_TRPR_PASS_CHARLIE"></Sound>
+    <Sound ID="VOX_TRPR_PASS_DELTA"></Sound>
+    <Sound ID="VOX_TRPR_PINNED_DOWN">
+      <Path name="data/sounds/voice/Phaetusa/Series_Shield_Broken__VO_Phaetusa_Series_Tone_Negative_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_PUMPUP">
+      <Path name="data/sounds/voice/Phaetusa/Series_Attack__VO_Phaetusa_Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_RELOAD">
+      <Path name="data/sounds/voice/Phaetusa/Series_Chosen__VO_Phaetusa_Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_ROGER">
+      <Path name="data/sounds/voice/Phaetusa/Series_Set_Fall__VO_Phaetusa_Series_Tone_Positive_005.wav" />
+      <Path name="data/sounds/voice/Phaetusa/Series_Chosen__VO_Phaetusa_Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTOFF">
+      <Path name="data/sounds/voice/Phaetusa/Series_Battle_Start__VO_Phaetusa_Series_Tone_Positive_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SILENTON">
+      <Path name="data/sounds/voice/Phaetusa/Series_Chosen__VO_Phaetusa_Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_SUSP_SEC"></Sound>
+    <Sound ID="VOX_TRPR_TANGODOWN">
+      <Path name="data/sounds/voice/Phaetusa/Series_Kill__VO_Phaetusa_Single_Kill_001.wav" />
+      <Path name="data/sounds/voice/Phaetusa/Series_Skill02__VO_Phaetusa_Single_Skill_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TANGOS">
+      <Path name="data/sounds/voice/Phaetusa/Single_Passive_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TARGET_SEC">
+      <Path name="data/sounds/voice/Phaetusa/Series_Up_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_TIME_TO_GO">
+      <Path name="data/sounds/voice/Phaetusa/Series_Attack__VO_Phaetusa_Series_Tone_Positive_003.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_VIP_DEAD">
+      <Path name="data/sounds/voice/Phaetusa/Series_Lose__VO_Phaetusa_Single_Lose_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_WAIT">
+      <Path name="data/sounds/voice/Phaetusa/Series_Chosen__VO_Phaetusa_Series_Tone_Positive_006.wav" />
+    </Sound>
+    <Sound ID="VOX_WARN_GRENADE">
+      <Path name="data/sounds/voice/Phaetusa/Series_Dying__VO_Phaetusa_Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_WARN_RPG">
+      <Path name="data/sounds/voice/Phaetusa/Series_Dying__VO_Phaetusa_Series_Tone_Negative_002.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_BREACHING_DOOR"></Sound>
+    <Sound ID="VOX_TRPR_COMPROMISED">
+      <Path name="data/sounds/voice/Phaetusa/Single_Passive_SSR_001.wav" />
+    </Sound>
+    <Sound ID="VOX_TRPR_DISGUISED"></Sound>
+  </Pack>
+
+</Sounds>

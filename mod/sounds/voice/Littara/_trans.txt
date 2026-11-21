@@ -1,0 +1,324 @@
+# Voice Line Translations for Littara
+# Generated via OpenAI (gpt-4o-transcribe + gpt-5)
+# Total files: 80
+
+Series_Battle_NormalKill__VO_Littara_Series_Hit__VO_Littara_Single_Hit_001.wav
+  JP: よし！
+  EN: Alright!
+
+Series_Battle_Start__VO_Littara_Series_Tone_Positive_006.wav
+  JP: 気をつけて!
+  EN: Watch out!
+
+Series_Chosen_Auto__VO_Littara_Series_Up_003.wav
+  JP: 正しい選択だね。
+  EN: Good call.
+
+Series_Chosen__VO_Littara_Series_Tone_Positive_008.wav
+  JP: 了解。
+  EN: Roger.
+
+Series_Daily_001.wav
+  JP: 司令官、僕は会話があまり得意じゃないから、言うことを静かに聞いてるだけでいい?
+  EN: Commander, I'm not much of a talker—mind if I just keep quiet and listen?
+
+Series_Daily_002.wav
+  JP: グリドってたまに子供っぽい突飛な発想するんだけど、子供の願い事っていつも素敵だよね。叶えてあげたい。
+  EN: Grid sometimes comes up with these childlike, off-the-wall ideas, but kids’ wishes are always wonderful. I want to make them come true.
+
+Series_Daily_003.wav
+  JP: 最近メイリンとよくテトラスで遊んでるよ。こんな互角に戦える人は初めて会ったって言われたけど本当なのかな?
+  EN: Lately I’ve been playing Tetras a lot with Meilin. She says I’m the first person she’s met who can go toe-to-toe with her like this—think that’s really true?
+
+Series_Daily_004.wav
+  JP: プロデューサーが心配だからって単独作戦に関する本をいっぱい勧めてくれたんだけど、僕ってそんな臆病に見えるかな。
+  EN: Just because he’s worried, the Producer recommended a bunch of books on solo ops… Do I really seem that timid?
+
+Series_Daily_005.wav
+  JP: クルリドから新しい紙飛行機の折り方を思いついたってメールが届いた、指揮官も知りたい?
+  EN: I got an email from Krulid saying they came up with a new way to fold paper airplanes—want to know too, Commander?
+
+Series_Daily_006.wav
+  JP: 疲れてるように見えるね。自然の音でも聞いてみる?ブルリドから聞いたリラックス方法なんだ。
+  EN: You look tired. How about some nature sounds? It’s a relaxation trick I picked up from Bururido.
+
+Series_Daily_007.wav
+  JP: プルリドが大変そうだったから、昨夜夜通しで方法を考えてたんだ。助けになるといいんだけど。
+  EN: Pururido looked like they were having a hard time, so I pulled an all-nighter coming up with a plan. Hope it helps.
+
+Series_Daily_008.wav
+  JP: そ、その髪、僕の日記みたいなものなんだ。指揮官は気にしないで。
+  EN: Th-this hair… it’s kind of like my diary. Don’t mind it, Commander.
+
+Series_Daily_009.wav
+  JP: ローザ隊長のこと、ウルリドに話したら、是非会ってみたいって言ってたよ。
+  EN: I told Ulrid about Captain Rosa—he said he’d love to meet her.
+
+Series_Daily_010.wav
+  JP: そ、そんなに見つめられると、こ、困るって。
+  EN: D-Don't stare at me like that—y-you're making me uncomfortable.
+
+Series_Die__VO_Littara_Series_Dying__VO_Littara_Series_Tone_Negative_001.wav
+  JP: 아.
+  EN: Ah.
+
+Series_Hit__VO_Littara_Series_Tone_Positive_009.wav
+  JP: いくよ!
+  EN: Here we go!
+
+Series_Kill__VO_Littara_Single_Kill_001.wav
+  JP: 消えて!
+  EN: Get lost!
+
+Series_Lose__VO_Littara_Single_Lose_001.wav
+  JP: 一体どこが駄目だったんだろう。
+  EN: Where did we go wrong?
+
+Series_Set_Fall__VO_Littara_Series_Tone_Positive_002.wav
+  JP: はっ。
+  EN: Yes, sir!
+
+Series_Skill01__VO_Littara_Single_Skill_001.wav
+  JP: 勝率を上げるよ。
+  EN: I'll boost our odds.
+
+Series_Skill02__VO_Littara_Series_SkillPatk01__VO_Littara_Series_SkillPatk02__VO_Littara_Single_Skill_002.wav
+  JP: 仲間は傷つけさせない。
+  EN: I won’t let my squad get hurt.
+
+Series_Skill02__VO_Littara_Series_SkillPatk03__VO_Littara_Series_Tone_Positive_007.wav
+  JP: 早く!
+  EN: Hurry!
+
+Series_Skill02__VO_Littara_Single_Skill_002.wav
+  JP: 仲間は傷つけさせない。
+  EN: No one hurts my squad.
+
+Series_SkillPatk01__VO_Littara_Series_Tone_Positive_010.wav
+  JP: 倒れて!
+  EN: Get down!
+
+Series_SkillPatk02__VO_Littara_Series_Tone_Negative_002.wav
+  JP: いたわ
+  EN: Found 'em!
+
+Series_SkillPatk03__VO_Littara_Series_Tone_Positive_003.wav
+  JP: 逃げるな!
+  EN: Don't run away!
+
+Series_SkillPatk03__VO_Littara_Series_Tone_Positive_005__VO_Littara_Series_Ultimate.wav
+  JP: こっちだよ!
+  EN: Over here!
+
+Series_Tone_Negative_002.wav
+  JP: いた。
+  EN: There they are.
+
+Series_Tone_Positive_001.wav
+  JP: 命中!
+  EN: Hit!
+
+Series_Tone_Positive_003.wav
+  JP: 逃げるな!
+  EN: Don’t run!
+
+Series_Tone_Positive_004.wav
+  JP: はっ
+  EN: Yes, sir!
+
+Series_Tone_Positive_005.wav
+  JP: こっちだよ!
+  EN: Over here!
+
+Series_Tone_Positive_007.wav
+  JP: 早くー
+  EN: Hurry up!
+
+Series_Tone_Positive_009.wav
+  JP: いくよ!
+  EN: Here I go!
+
+Series_Tone_Positive_010.wav
+  JP: 倒れて!
+  EN: Get down!
+
+Series_Ultimate__VO_Littara_Single_Ultimate_SR_001.wav
+  JP: プラン実行!
+  EN: Execute the plan!
+
+Series_Up_001.wav
+  JP: ほんとうにありがとう
+  EN: Thank you so much!
+
+Series_Up_002.wav
+  JP: これでもっと効率よく計画を進められるね。
+  EN: This’ll let us execute the plan more efficiently.
+
+Series_Up_004.wav
+  JP: 能力上昇
+  EN: Power up!
+
+Series_Up_005.wav
+  JP: このことはきっと忘れないよ。
+  EN: I won’t forget this.
+
+Series_Up_006.wav
+  JP: 強くなった。
+  EN: I'm stronger now.
+
+Series_Up_007.wav
+  JP: これも計画の一部。
+  EN: All part of the plan.
+
+Series_Up_008.wav
+  JP: いいね。
+  EN: Nice.
+
+Series_Win__VO_Littara_Single_Win_001.wav
+  JP: ちゃんと戦力配置を考えれば、勝利への道は開かれる!
+  EN: If we plan our deployment properly, the path to victory opens up!
+
+Single_Acquire_R_001.wav
+  JP: もう一年か。エルモ号でまだ手伝えることはある?何かあったら気軽に話してね。
+  EN: A year already. Anything I can still help with aboard the Elmo? If anything comes up, just let me know.
+
+Single_Acquire_SR_001.wav
+  JP: お互いに助け合えた一年だったね。これからもいろんな事態に備えて計画を練っていかないと。指揮官に頼りにされている限り、誰よりも役に立ってみせるから。
+  EN: We had each other’s backs this year. We need to keep planning for whatever comes next. As long as you count on me, Commander, I’ll make sure I’m your most useful asset.
+
+Single_Anniversary_001.wav
+  JP: 指揮官、僕たちの歩む道はまだ長い。この一年ハラハラすることもあったけど、これからも指揮官と協力して、いろんな困難を乗り越えられるといいな。
+  EN: Commander, we’ve still got a long way to go. We had some tense moments this past year, but I hope we can keep working together and overcome whatever comes our way.
+
+Single_Birthday_R_001.wav
+  JP: 今日は指揮官にとって一年で最も素敵な日だね。お誕生日おめでとう。
+  EN: Today’s the best day of the year for you, Commander. Happy birthday!
+
+Single_Birthday_SR_001.wav
+  JP: 指令室に手紙を置いておいたよ。誕生日おめでとうって、いろんな国の言葉で書いてあるから、見てくれると嬉しいな。
+  EN: I left a note in the command room. It says “Happy Birthday” in a bunch of languages—hope you check it out.
+
+Single_Birthday_SSR_002.wav
+  JP: 今日は指揮官にとって特別な日なんだよね。お誕生日おめでとう。ボクの作ったケーキは指令室に置いておいたよ。
+  EN: It’s your special day today, Commander. Happy birthday. I left the cake I baked in the command center.
+
+Single_Children_001.wav
+  JP: 今日は一日中ヘレナのお絵かきに付き合ってたよ。それにしても、子供の想像力って不思議だなあ……指揮官、ボクたちの描いた絵、見てみる?
+  EN: I spent the whole day drawing with Helena. Kids’ imaginations are something else… Commander, want to see the pictures we drew?
+
+Single_Christmas_001.wav
+  JP: メリークリスマス、指揮官。君の靴下なら既にプレゼントでいっぱいだよ。僕の分も入れてあるけど、気に入ってくれると嬉しいな。
+  EN: Merry Christmas, Commander. Your stocking’s already stuffed with presents. I slipped my gift in there too—hope you like it.
+
+Single_Christmas_002.wav
+  JP: メリークリスマス、指揮官。昨夜指揮官と作ったジンジャーブレッドハウス、もうみんなで食べ終わったよ。僕たちの手作りがあんなにも喜ばれるなんて、なんだか嬉しくなるね。この気持ちを指揮官と共有したかったんだ。
+  EN: Merry Christmas, Commander. The gingerbread house we made together last night—everyone’s already eaten it. It feels great to see our handiwork make them that happy. I wanted to share that feeling with you, Commander.
+
+Single_Duanwu_001.wav
+  JP: 指揮官、今日は端午節だよ。メイリンと雄黄酒を作ってみたんだ。魔除けの効果があるらしいんだけど、指揮官も飲んでみる?
+  EN: Commander, it’s the Dragon Boat Festival today. Meilin and I tried making some realgar wine. It’s supposed to ward off evil—want to try some too?
+
+Single_Friendliness_001.wav
+  JP: し、指揮官、な、何か用？今日はまだ仕事があるから、何もないなら先行くね！
+  EN: C-Commander, d-do you need something? I’ve still got work to do today, so if that’s all, I’m heading out!
+
+Single_Friendliness_002.wav
+  JP: もし面倒な問題があったら、すぐ解決策を報告書にまとめて送るから、遠慮なく相談してね。
+  EN: If any tricky problems come up, I’ll put together a report with the fix and send it right away—so don’t hesitate to ask.
+
+Single_Friendliness_003.wav
+  JP: たとえぐちゃぐちゃでも、実際に書き起こしてみると言いたいことって自然とまとまってくるんだよね。
+  EN: Even if it’s a mess, once you actually write it out, what you want to say just naturally comes together.
+
+Single_Friendliness_004.wav
+  JP: こんにちは指揮官...限界？これ以上は恥ずかしいよ...
+  EN: Hi, Commander... My limit? Any more and I’ll be embarrassed...
+
+Single_Friendliness_006.wav
+  JP: 指揮官って、手紙をもらったことある?時空を超えるコミュニケーション手段が昔からあったなんて、信じられないよね。
+  EN: Commander, have you ever gotten a letter? Hard to believe they had a way to communicate across time and space even back then, right?
+
+Single_Friendliness_007.wav
+  JP: 素体がいつも通り動くだけでも十分ありがたいけど、素晴らしい人と過ごす時間は何物にも代えがたいよ。
+  EN: I’m grateful enough just to have this body working like normal, but nothing compares to time spent with someone wonderful.
+
+Single_Friendliness_008.wav
+  JP: 口に出せない言葉を書き起こしては、飛行機にして飛ばしてたけど、指揮官に会ってからは少し勇敢になりたくなったかな。
+  EN: I used to write down the words I couldn’t say, fold them into paper airplanes, and let them fly, but since I met you, Commander, maybe I want to be a little braver.
+
+Single_Friendliness_009.wav
+  JP: 尊敬されたい、認められたい、受け入れられたい。そんな誰しもが持ってる願いを、ウルリドは指揮官は叶えてくれた。
+  EN: To be respected, to be recognized, to be accepted. The commander made those wishes come true for Ulrid.
+
+Single_Friendliness_010.wav
+  JP: 僕たちのコミュニティ、結構大きくなったんだ。それでもしよかったら一緒に見てみない？指揮官はさ、もう十分信用できる人だから。
+  EN: Our community’s gotten pretty big. If you’d like, let’s go take a look together. We trust you now, Commander.
+
+Single_Friendliness_011.wav
+  JP: 指揮官の悩みも不安も、僕は知りたい。だから何かあったら話してね。誰よりも真剣に聞いてみせるから。
+  EN: I want to hear about your worries and fears, Commander. So if anything’s on your mind, talk to me. I promise I’ll listen more seriously than anyone else.
+
+Single_Friendliness_012.wav
+  JP: し、指揮官、この手紙受け取って！じゃ、じゃあ、僕はもう行くね！
+  EN: C-Commander, please take this letter! W-well then, I’ll be going now!
+
+Single_Friendliness_013.wav
+  JP: ほとんどのことは前もって計画を立てれるのに、指揮官のことになるとどうしてできないんだろう。
+  EN: We can plan almost everything in advance—so why can’t we when it comes to the Commander?
+
+Single_Login_001.wav
+  JP: 指揮官、今日も一緒に頑張ろう!
+  EN: Commander, let's do our best together again today!
+
+Single_MidAutumn_001.wav
+  JP: ただ願わくは人、将来にして千里先見を共にせんことを。メイリンに教わった詩だよ。たとえ一緒じゃなくても、綺麗なお月様はみんなで見れるって意味なんだって。
+  EN: May we live long, and though a thousand miles apart, share the same bright moon. It’s a poem Meilin taught me. It means that even if we’re not together, we can all look at the same beautiful moon.
+
+Single_MidAutumn_002.wav
+  JP: 今日のデッキは賑やかだね。いつもの静けさはなくなっちゃったけど、みんなで月明かりの下集まるっていうのも案外いいかも。中秋節おめでとう、指揮官。
+  EN: The deck’s lively today. We’ve lost the usual quiet, but getting everyone together under the moonlight is actually pretty nice. Happy Mid-Autumn Festival, Commander.
+
+Single_NewYear_001.wav
+  JP: 元日は素敵な希望を未来に託す日ってどこかで見たことがある。指揮官はどんなことを祈るの?僕は周りの人を助けられるようになりたいかな。
+  EN: I saw somewhere that New Year’s Day is when we pin our hopes on the future. What are you wishing for, Commander? I think I’d like to be someone who can help the people around me.
+
+Single_NewYear_002.wav
+  JP: また今年の目標を立てないとね。今年はもっと頼れるようになって、みんなの力になりたいな。指揮官の目標はわからないけど、指揮官も達成できるといいね。
+  EN: Guess it’s time to set my goals for the year. This year, I want to be more dependable and help everyone out. I don’t know what your goals are, Commander, but I hope you achieve them too.
+
+Single_Obon_001.wav
+  JP: お盆には灯籠を流す習慣があるけど、このオセエリアには砂しかないから、お空を川に見立てて、天灯を飛ばすしかなさそうだね。指揮官、一緒にやる?
+  EN: During Obon we float lanterns on the water, but out here in Oseeria it’s nothing but sand—so let’s treat the sky as our river and launch sky lanterns. Commander, want to join me?
+
+Single_Obtain_SR_001.wav
+  JP: し、し、しきかん！ どうも！ぼ、ぼ、ぼくに何か手伝えることはある？
+  EN: C-c-Commander! Hi! I-I-is there anything I can do to help?
+
+Single_SpringFes_001.wav
+  JP: ベルモンド号、賑わってるね。メイリーに星書を教わったんだけど、すぐにできるようになったんだ。縁起のいい模様を作ったから、みんなに渡したいな。もちろん、指揮官にもね。
+  EN: The Belmond’s really bustling. Meili taught me astral script, and I picked it up right away. I made some lucky designs, so I want to hand them out to everyone—of course, you too, Commander.
+
+Single_SpringFes_002.wav
+  JP: 春節あけましておめでとう。エルモ号のみんなと煮込み料理を作ったんだけど、楽しかったなぁ。諍いなく仲良くできるいい日だね、今日は。
+  EN: Happy Lunar New Year! Cooked up some stew with everyone on the Elmo—had a great time. Today’s a good day: no squabbles, just getting along.
+
+Single_ThanksGiving_001.wav
+  JP: いつもお世話になってるお礼に、いろんな闇ブローカーの価格を比べてエルモ号の買い物プランを見直してみたよ。だいたい40%くらいの節約が期待できるかな。
+  EN: As thanks for always having my back, I shopped around the black-market brokers and reworked the Elmo’s shopping list. Should save us about forty percent.
+
+Single_Title_001.wav
+  JP: ドールズフロントライン2エクシリウム
+  EN: Girls' Frontline 2: Exilium
+
+Single_Valentine_001.wav
+  JP: 指令室に今日にぴったりのチョコを置いておいたよ。
+  EN: I left some chocolate in the Command Center—perfect for today.
+
+Single_Valentine_002.wav
+  JP: 僕の用意したチョコは枕元に置いておいたよ。夜部屋に忍び込んだりしちゃってごめんね。静かな夜の方が想いを伝えるのにぴったりだったから。
+  EN: I left the chocolates I made by your pillow. Sorry for sneaking into your room at night. A quiet night felt like the perfect time to tell you how I feel.
+
+Single_WhiteVale_001.wav
+  JP: プレゼント?実は僕もよ、は、初めてお返し貰っちゃった。ありがとう指揮官!
+  EN: A present? Actually, me too—th-this is my first time getting a return gift. Thanks, Commander!
+

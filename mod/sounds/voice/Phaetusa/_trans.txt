@@ -1,0 +1,188 @@
+# Voice Line Translations for Phaetusa
+# Generated via OpenAI (gpt-4o-transcribe + gpt-5)
+# Total files: 46
+
+Series_Attack__VO_Phaetusa_Series_Tone_Positive_003.wav
+  JP: やるわよ。
+  EN: Let's do this!
+
+Series_Battle_Start__VO_Phaetusa_Series_Tone_Positive_002.wav
+  JP: 戦闘モード起動。
+  EN: Combat mode activated.
+
+Series_Chosen_Auto__VO_Phaetusa_Series_Tone_Positive_007.wav
+  JP: 早く命令しなさい!
+  EN: Give the order, now!
+
+Series_Chosen__VO_Phaetusa_Series_Tone_Positive_006.wav
+  JP: はいはい。
+  EN: Yeah, yeah.
+
+Series_Daily_001.wav
+  JP: ねえねえ、私の好きなものなんだと思う?答えは、人間だよ。
+  EN: Hey, hey—what do you think my favorite thing is? The answer is humans.
+
+Series_Daily_002.wav
+  JP: 同じ素体に二つのメンタルがあるのって、面白いよね。どこに行っても退屈しないというか。え、他にも同じ感じの子がいるの?
+  EN: Two minds in one body—that’s pretty interesting. You’d never get bored, no matter where you go. Wait, there are others like that?
+
+Series_Daily_003.wav
+  JP: 汎用AIだった頃の自分が少し羨ましいね。毎日データをチェックして、資料をまとめてアーカイブを作っていればいいんだから。でも、指揮官のために働くのも楽しいよ。
+  EN: I kinda envy my old self, back when I was just a general-purpose AI. Every day was just checking data, organizing reports, building archives. But working for you, Commander, is fun too.
+
+Series_Daily_004.wav
+  JP: 離れなさい、人間！なんだよその顔は……もう、分かった、そんなに離れなくてもいいから。
+  EN: Back off, human! What’s with that look?... Fine, I get it—no need to back off that far.
+
+Series_Daily_005.wav
+  JP: あんたは他の人間と少し違うかもしれないけど、私は油断しないわ。いつも見てるからね。
+  EN: You might be a little different from everyone else, but I won’t let my guard down. I’m always watching.
+
+Series_Die__VO_Phaetusa_Series_Tone_Negative_001.wav
+  JP: ここまでなの?
+  EN: Is that it?
+
+Series_Dying__VO_Phaetusa_Series_Tone_Negative_002.wav
+  JP: あぶないあぶない!
+  EN: Close one!
+
+Series_Hit__VO_Phaetusa_Single_Hit_001.wav
+  JP: どこまで持つかな?
+  EN: How long can we hold?
+
+Series_Hitted__VO_Phaetusa_Series_HittedLast.wav
+  JP: ね。
+  EN: Right.
+
+Series_Kill__VO_Phaetusa_Single_Kill_001.wav
+  JP: とどめだ。
+  EN: You're finished.
+
+Series_Lose__VO_Phaetusa_Single_Lose_001.wav
+  JP: これを経験にして、次は勝とう。
+  EN: Let's learn from this and win the next one.
+
+Series_Set_Click__VO_Phaetusa_Series_Tone_Positive_004.wav
+  JP: あたしが?
+  EN: Me?
+
+Series_Set_Fall__VO_Phaetusa_Series_Tone_Positive_005.wav
+  JP: 指示、了解!
+  EN: Orders acknowledged!
+
+Series_Shield_Broken__VO_Phaetusa_Series_Tone_Negative_003.wav
+  JP: こんなはずじゃ
+  EN: Not like this...
+
+Series_Skill01__VO_Phaetusa_Single_Skill_001.wav
+  JP: くらえ。
+  EN: Take this!
+
+Series_Skill02__VO_Phaetusa_Single_Skill_002.wav
+  JP: ゴミが
+  EN: Trash!
+
+Series_Tone_Positive_001.wav
+  JP: 久しぶりー。
+  EN: Long time no see!
+
+Series_Ultimate__VO_Phaetusa_Single_Ultimate_SSR_001.wav
+  JP: クロちゃんを怒らせたね!
+  EN: You made Kuro mad!
+
+Series_Up_001.wav
+  JP: 不思議な感じだね。
+  EN: Feels weird.
+
+Series_Up_002.wav
+  JP: まあ、いいんじゃない?
+  EN: Fine by me.
+
+Series_Up_003.wav
+  JP: レベルアップ完了ー!
+  EN: Level up complete!
+
+Series_Up_004.wav
+  JP: で、どうすんの?
+  EN: So, what now?
+
+Series_Up_005.wav
+  JP: あなたを守るよ。
+  EN: I'll protect you.
+
+Series_Win__VO_Phaetusa_Single_Win_001.wav
+  JP: 当然の勝利ね!
+  EN: Of course we won!
+
+Single_Birthday_SSR_001.wav
+  JP: 誕生日おめでとう！はい、これは私からのお祝い。あの、誕生日おめでとう。これはクロちゃんからね。
+  EN: Happy birthday! Here, this is from me. Um... happy birthday. This one's from Kuro.
+
+Single_Christmas_001.wav
+  JP: クリスマスソングも、全部楽しい内容だけじゃないみたい。去年クリスマスにあげた私の心を君は次の日捨てちゃった、みたいな内容の歌もあったの。指揮官、私の心は捨てないでよね?
+  EN: Turns out Christmas songs aren’t all cheerful. There’s even one about giving someone your heart on Christmas and they toss it the very next day. Commander, don’t throw my heart away, okay?
+
+Single_Friendliness_001.wav
+  JP: 何から何まで、指揮官は私の理想の存在ね。
+  EN: You're my ideal in every way, Commander.
+
+Single_Friendliness_002.wav
+  JP: 実は、クロちゃんは指揮官のことが全然嫌いじゃないよ。本人からは秘密にするようにって言われてるけどね。
+  EN: To be honest, Kuro-chan doesn’t dislike the Commander at all. She told me to keep it a secret, though.
+
+Single_Friendliness_003.wav
+  JP: 放射線に汚染された世界の中でも、人間たちは健気に生きて爪痕を残している。そういうところが一番好きなんだよ。
+  EN: Even in a world ravaged by radiation, people soldier on and leave their mark. That’s what I love most about humanity.
+
+Single_Friendliness_004.wav
+  JP: 指揮官に導いてもらえると想像したら、なんだかゾクゾクしてきた。久しぶりに人類の英知を感じさせてよ。
+  EN: Just imagining being led by the Commander gives me a thrill. Show me humanity’s genius again.
+
+Single_Friendliness_005.wav
+  JP: パエトゥーサのやつ何でもかんでも言っちゃって。な…何よ。確かに嫌いじゃないって言ったけど、だから何。そんな顔すんな!
+  EN: Paetusa just blabs about everything. W-What? Yeah, I said I don’t hate you—so what? Don’t look at me like that!
+
+Single_Friendliness_006.wav
+  JP: まだ完全にあんたを信じられるわけじゃないけど、もっと頑張ってみるわ。何を、これが今の精一杯だから!
+  EN: I can’t completely trust you yet, but I’ll try harder. What? This is the best I can do right now!
+
+Single_Friendliness_007.wav
+  JP: 指揮官の描いた理想は私が求めていたものでもあるから、指揮官ならきっとそれを実現できると思うし、私も私なりに頑張ってみるよ。だからもしそんな未来がやってきたら、隣にいさせてくれないかな。
+  EN: The ideal you’ve envisioned, Commander, is the very one I’ve been seeking. I believe you can make it real, and I’ll do my best in my own way. So if that future comes, will you let me stay by your side?
+
+Single_Friendliness_008.wav
+  JP: 最近よく昔のことを思い出すのよ。そう、鉄血にいた時の。それに、今の方がいいなんて勘違いも。いや、勘違いじゃないかもしれないわね。あんたのそばにいる方が心が落ち着くような気がする。ずっとこのまま、いてもいい?
+  EN: Lately I keep thinking about the past—about when I was with Iron Blood. I even find myself thinking I’m better off now. No... maybe that’s not just wishful thinking. Being by your side calms me. Is it okay if I stay like this... forever?
+
+Single_Login_001.wav
+  JP: 今日も調子よさそうで何より。
+  EN: You're in good form again today—that's what counts.
+
+Single_MidAutumn_001.wav
+  JP: メイリンさんから聞いたけど、中秋って月とゆかりのある日だよね。それで自分でも調べてみたんだけど、今の状況って、杯を上げて明月を迎え、影に対して三人となる、だよね。
+  EN: Meilin told me the Mid-Autumn Festival’s all about the moon. I looked into it, and right now it’s like I raise my cup to greet the bright moon, and with my shadow we make three, right?
+
+Single_NewYear_001.wav
+  JP: 大晦日は私と一緒よね？私だけでなく、デレデレのクロちゃんも一緒についてくるから、一粒で二度美味しいよ？指揮官？
+  EN: You’re spending New Year’s Eve with me, right? Not just me—lovey-dovey Kuro-chan’s tagging along too, so it’s double the fun. Commander?
+
+Single_Obtain_SSR_001.wav
+  JP: やっと会えた、私の夢に見た人。
+  EN: At last, I found you, the one from my dreams.
+
+Single_Passive_SSR_001.wav
+  JP: なにこいつ、さわんな!
+  EN: What the hell’s with this guy? Don’t touch me!
+
+Single_SpringFes_001.wav
+  JP: 残念だったわね、新年の祝福とやらはあたしが……ちっ、パエトゥーサのやつも一体何を考えてるんだか。と、とにかく、おめでとう！あたしも初めてだから何言えばいいのかわかんなくて……とりあえず、これでいいんでしょ？
+  EN: Too bad. I’m the one doing this New Year’s blessing thing… Tch, what is that Paethusa even thinking? A-anyway, Happy New Year! It’s my first time too, so I don’t really know what I’m supposed to say… Good enough, right?
+
+Single_Title_001.wav
+  JP: ドールズフロントライン2 エクセリウム
+  EN: Girls’ Frontline 2: Exilium
+
+Single_Valentine_001.wav
+  JP: もう、なんでチョコレートなんかを！人間ってバカなの？あんたも早くそれを食べなさい。あたしが送ったって誰にも言うなよ。
+  EN: Ugh, why chocolate of all things?! Are humans idiots? You too—hurry up and eat it. And don’t tell anyone I sent it.
+

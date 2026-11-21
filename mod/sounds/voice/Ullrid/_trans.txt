@@ -1,0 +1,284 @@
+# Voice Line Translations for Ullrid
+# Generated via OpenAI (gpt-4o-transcribe + gpt-5)
+# Total files: 70
+
+Series_Daily_002.wav
+  JP: キャロリックのような衣装の人形は滅多に見られないと、リッタラも言っていた。これほど多種多様な人形を傘下に収めるとは、さすがは指揮官だ。
+  EN: Rittala said the same—dolls in Carolic-style outfits are rarely seen. To have such a wide variety under your command—just what I’d expect of you, Commander.
+
+Series_Daily_005.wav
+  JP: 指揮官のことはスオミから聞いている。そして、信じているとも。彼女の話も、あなたが彼らとは違うということも。
+  EN: I heard about you from Suomi, Commander. And I do believe her—what she told me, and that you’re not like the others.
+
+Series_Daily_006.wav
+  JP: 人間に対して敵意はない。いい人間と悪い人間がいるのも承知の上だ。だが判別が難しくて、まだまだ勉強しなくては。
+  EN: I bear no hostility toward humans. I know there are good ones and bad ones. But telling them apart is hard, and I still have a lot to learn.
+
+Series_Daily_007.wav
+  JP: ドシェーヴヌイは特別な人形だ。たまにおかしな物言いをするが、仕事はよく頑張ってくれている。
+  EN: Doshevny’s a special doll. Sometimes says odd things, but they get the job done.
+
+Series_Daily_008.wav
+  JP: グローザは信頼に値する隊長だ。彼女からもっと多くのことを学ばなくては。
+  EN: Groza is a trustworthy captain. I must learn more from her.
+
+Series_Daily_009.wav
+  JP: 物資は、こんな分け方でいいだろうか。それとも、ここはリッタラに聞くべきか。
+  EN: Is this split of the supplies okay? Or should I ask Rittara?
+
+Series_Daily_010.wav
+  JP: リラックス方法？よくぞ聞いてくれた。私のイチオシは頭皮マッサージャー。信じられないほど気持ちよくなれるぞ。
+  EN: Relaxation? Glad you asked. My go-to is a scalp massager. Feels unbelievably good.
+
+Series_Hit__VO_Ullrid_Series_Tone_Positive_003.wav
+  JP: 了解。
+  EN: Roger.
+
+Series_Hit__VO_Ullrid_Series_Tone_Positive_009.wav
+  JP: 私はここだ。
+  EN: I'm here.
+
+Series_Hit__VO_Ullrid_Single_Hit_001.wav
+  JP: 自由なる矢は決して外れない。
+  EN: Freedom’s arrow never misses.
+
+Series_Hitted.wav
+  JP: 啊
+  EN: Ah!
+
+Series_Kill__VO_Ullrid_Single_Kill_001.wav
+  JP: 落ちろ!
+  EN: Go down!
+
+Series_Lose__VO_Ullrid_Single_Lose_001.wav
+  JP: 光学迷彩起動。すまない、私のミスだ。責任は取ろう。
+  EN: Optical camouflage engaged. My apologies—my mistake. I will take responsibility.
+
+Series_Skill01__VO_Ullrid_Single_Skill_001.wav
+  JP: 瞬きしている場合か。
+  EN: Now’s not the time to blink!
+
+Series_Skill02__VO_Ullrid_Single_Skill_002.wav
+  JP: 私の腕を信じろ。
+  EN: Trust my skills.
+
+Series_Tone_Negative_001.wav
+  JP: まずい。
+  EN: Not good.
+
+Series_Tone_Negative_002.wav
+  JP: 落ち着け。
+  EN: Stay calm.
+
+Series_Tone_Positive_002.wav
+  JP: 獲物は近くだ。
+  EN: Prey’s nearby.
+
+Series_Tone_Positive_003.wav
+  JP: 了解。
+  EN: Roger.
+
+Series_Tone_Positive_005.wav
+  JP: 命中。
+  EN: Hit.
+
+Series_Tone_Positive_006.wav
+  JP: 狩りの時間だ。
+  EN: Time to hunt.
+
+Series_Tone_Positive_008.wav
+  JP: 身を隠す。
+  EN: Taking cover.
+
+Series_Tone_Positive_009.wav
+  JP: 私はここだ。
+  EN: I'm here.
+
+Series_Tone_Positive_010.wav
+  JP: し、静かに。
+  EN: Shh. Quiet.
+
+Series_Ultimate__VO_Ullrid_Single_Ultimate_SSR_001.wav
+  JP: これで終わらせる!
+  EN: This will end it!
+
+Series_Up_001.wav
+  JP: 悪くない。
+  EN: Not bad.
+
+Series_Up_002.wav
+  JP: まだまだ頑張らなくては。
+  EN: I can’t let up yet.
+
+Series_Up_003.wav
+  JP: とてもいい経験だった。
+  EN: That was a great experience.
+
+Series_Up_004.wav
+  JP: さらに成長できた。
+  EN: I've gotten even stronger.
+
+Series_Up_005.wav
+  JP: しがらみを振り切ってみせる。
+  EN: I'll break free of these shackles.
+
+Series_Up_006.wav
+  JP: 決まったからには行動だ。
+  EN: It's decided—time to act.
+
+Series_Up_007.wav
+  JP: 心が休まるな。
+  EN: What a relief.
+
+Series_Up_008.wav
+  JP: いい気分だ。
+  EN: Feeling good.
+
+Series_Win__VO_Ullrid_Single_Win_001.wav
+  JP: これも、みんなのおかげだ。
+  EN: This is thanks to all of you.
+
+Single_Acquire_R_001.wav
+  JP: 指揮官、この一年みんなの力になってくれたことに感謝する。これからもどうかよろしく頼む。
+  EN: Commander, thank you for supporting everyone this past year. Please continue to look after us.
+
+Single_Acquire_SSR_001.wav
+  JP: 時の流れというのは早いな、指揮官。この一年、ずっと見てきたが、あなたは信頼できる仲間にして、私が見習うべき人格の持ち主だ。
+  EN: Time flies, Commander. Over the past year I’ve watched you—you’re a trusted ally, and a role model to me.
+
+Single_Anniversary_001.wav
+  JP: 一周年だな、指揮官。あなたに出会うまで、人間とこんなにも長く仕事をするとは思わなかった。
+  EN: It’s been a year, Commander. Until I met you, I never thought I’d be working with a human this long.
+
+Single_Birthday_R_001.wav
+  JP: 誕生日おめでとう、指揮官。いくら忙しくても、大事な日は忘れるな。適度な息抜きがあってこそ、効率は上がるものだぞ。
+  EN: Happy birthday, Commander. No matter how busy you get, don’t forget the important days. Efficiency improves when you take proper breaks.
+
+Single_Birthday_SSR_001.wav
+  JP: そんなに張り詰めてどうする。特別な日なんだから、少しはリラックスしたらどうだ?そうだ、大事なことを言い忘れていたな。誕生日おめでとう。
+  EN: Why so tense? It’s a special day—try to relax a little. Oh, right, I forgot to say something important. Happy birthday.
+
+Single_Birthday_SSR_002.wav
+  JP: まさか、誕生日を二回も祝うことになるとは……ひょっとすると、一番長く共にした人間は指揮官かもしれないな。今後もそうなるだろうが、決して悪いことではない。誕生日おめでとう、指揮官。
+  EN: I never thought I’d end up celebrating your birthday twice… Maybe you’re the one I’ve spent the most time with, Commander. It’ll probably stay that way—and that’s not a bad thing. Happy birthday, Commander.
+
+Single_Children_001.wav
+  JP: そのリラックスグッズを私に？あなたにとって、私はやはり子供だったのか。その評価、必ず払拭しなくては。だが、このプレゼント自体はとてもセンスがいい。礼を言うぞ。
+  EN: That relaxation gift—for me? So I’m still a child to you, after all. I shall have to dispel that notion. Still, the gift itself shows excellent taste. You have my thanks.
+
+Single_Christmas_001.wav
+  JP: 実際、クリスマスがなんなのかはまだあまりわかっていない。だが、みんなが楽しそうに遊んでいるのを見ると、心が満たされる。ところで、大きなクリスマスツリーを用意したんだが、一緒に飾り付けをしないか?
+  EN: Honestly, I still don’t really get what Christmas is. But seeing everyone having so much fun warms my heart. Anyway, I’ve got a big Christmas tree ready—want to decorate it with me?
+
+Single_Christmas_002.wav
+  JP: あの華麗な手さばき、スプリングフィールドはクリスマスの準備に手慣れているように見えるな。それはさておき、今日は去年よりもサプライズをたくさん用意したんだ。仕事もいいが、時にはリラックスも必要だぞ。
+  EN: Those deft hands—Springfield looks like a pro at getting ready for Christmas. Anyway, I’ve got more surprises lined up than last year. Work’s fine, but you need to relax once in a while.
+
+Single_Duanwu_001.wav
+  JP: 島木の作り方をメイリンに習いたいのだが、指揮官から頼んでもらえないだろうか。きっと実りのある取引になるはずだ。
+  EN: I’d like to learn how to make a shimaki from Meilin—could you ask her on my behalf, Commander? I’m sure it’ll be a mutually beneficial deal.
+
+Single_Friendliness_001.wav
+  JP: 私たちと手を組まないか、指揮官。条件さえ合えば、援助は惜しまないぞ。
+  EN: Care to join forces with us, Commander? If the terms are right, we won't hold back our support.
+
+Single_Friendliness_003.wav
+  JP: エルモ号に乗り込む前は、少し心配もあった。だが、指揮官に会ってからは、今やその不安も消えている。
+  EN: I was a little worried before boarding the Elmo. But after meeting the Commander, those fears are gone.
+
+Single_Friendliness_004.wav
+  JP: 指揮官の経歴を聞いたことはあるが、どれも断片的でな…あ、自ら話してくれるだと？それは助かる！
+  EN: I’ve heard about your background, but only in bits and pieces… Oh? You’ll tell me yourself? That’s a big help!
+
+Single_Friendliness_005.wav
+  JP: リーダーとして、私にはまだまだ至らないところが多い。ここは指揮官を手本に…あ、何がおかしい?私は大真面目だぞ。
+  EN: As a leader, I still have a lot of shortcomings. I’ll take a page from the Commander’s book… Huh? What’s so funny? I’m dead serious.
+
+Single_Friendliness_006.wav
+  JP: ああ、この緩衝材をプチプチ潰す感覚、たまらないな…指揮官もどうだ？あっという間に気が休まるぞ。
+  EN: Ahh, I can’t get enough of popping this bubble wrap... Wanna try, Commander? It’ll relax you in no time.
+
+Single_Friendliness_007.wav
+  JP: 歌のない音楽を聴くのが好きでな。味気ないとよく言われるが、私にとってはこれが落ち着くんだ。指揮官も聴いてみるか?
+  EN: I like listening to instrumental music. People often say it’s bland, but it helps me relax. Care to give it a listen, Commander?
+
+Single_Friendliness_008.wav
+  JP: 指揮官は人員拡大において管理面で困ったことはあるか?私もリッターも不慣れだから、指揮官に教えてもらいたいんだ。
+  EN: Commander, have you run into any management issues when expanding the squad? Ritter and I are both inexperienced at this, so we’d like you to show us the ropes.
+
+Single_Friendliness_009.wav
+  JP: この弓は私の一番大切なものだ。弓を引き絞るたび、昔の記憶が呼び起こされる。指揮官もどうだ?私が手ほどきしよう。ううん、少し緊張しているな。近付きすぎたせいだろうか?
+  EN: This bow is my most treasured possession. Every time I draw it back, old memories return. How about it, Commander? I’ll give you some pointers. Hmm... I’m a little on edge. Maybe I’m too close?
+
+Single_Friendliness_010.wav
+  JP: 指揮官も、人形を相手に意見しづらくなったことがあるのか?よかった……いや、私もなんだ。やはり私たちは、互いに理解しあえる存在だな。
+  EN: Commander, have you ever found it hard to speak up to a doll? That’s a relief… I mean, me too. I guess we really can understand each other.
+
+Single_Friendliness_011.wav
+  JP: すまない。近頃ストレスが溜まりすぎていて、みっともないところを……どうか、このことは公害しないでくれ。この通りだ。
+  EN: Sorry. I’ve been under way too much stress lately and showed you something embarrassing... Please, don’t tell anyone about this. I’m begging you.
+
+Single_Friendliness_012.wav
+  JP: 多くの人形が、タチの悪い人間に飼われては不憫な目にあっている。もし人間がみんな指揮官のようだったら……それじゃ世界が破滅する?なぜだ、あなたのような人間がいてこそ、世界は良くなるはずだろ?
+  EN: Too many dolls are owned by nasty humans and end up suffering. If everyone were like you, Commander... would that really doom the world? Why? It’s people like you who should be making the world better.
+
+Single_Friendliness_013.wav
+  JP: 指揮官、これを。私はかつて、自分をこの矢と重ね合わせ、弓から放たれることこそが自由だと考えていた。だが、自由には選択が伴う。今は…誰かの矢として握られていたい。
+  EN: Commander, take this. I used to see myself in this arrow, believing that being loosed from the bow was true freedom. But freedom comes with choices. Now... I want to be held in someone’s hand, as their arrow.
+
+Single_Login_001.wav
+  JP: 指揮官、私にできることがあれば、心置きなく言ってくれ。
+  EN: Commander, if there’s anything I can do, don’t hesitate to ask.
+
+Single_MidAutumn_001.wav
+  JP: メイリンに聞いた話だが、月宮に閉じ込められた仙女は、誰かを守るために仙薬を飲み、愛する者と離れ離れになったそうだ。一体どれだけの勇気があればそんな選択ができるのか。
+  EN: Meilin told me the immortal maiden locked in the Moon Palace drank the elixir of immortality to protect someone, and was separated from the one she loved. How much courage would it take to make a choice like that?
+
+Single_MidAutumn_002.wav
+  JP: 今年もメイリンに興味深い話を伺った。月では仙女の寂しさを慰めるために、うさぎたちが美味しいお餅を作るんだそうだ。きっと、それだけ仙女が大切なのだろうな。
+  EN: I heard another interesting story from Meiling this year. They say that on the Moon, rabbits make delicious mochi to comfort the lonely celestial maidens. I suppose that’s how important those maidens are.
+
+Single_NewYear_001.wav
+  JP: 人間は元日になると新年の目標を決めるとメイリンに聞いた。私のは既に決まっている。指揮官も早く決めたらどうだ?これからも一年間、よろしく頼むぞ。
+  EN: I heard from Meilin that humans set New Year’s resolutions on New Year’s Day. Mine’s already set. You should hurry up and pick yours too, Commander. I’m counting on you for the year ahead.
+
+Single_NewYear_002.wav
+  JP: 去年の目標は達成できたか、指揮官。私?完璧とは言えないが、まずまずといったところだな。今年の目標も、一緒に決めないか?
+  EN: Did you hit last year’s goals, Commander? Me? Not perfect, but decent. Shall we set this year’s goals together, too?
+
+Single_Obtain_SSR_001.wav
+  JP: 指揮官、どうか私という矢を導いてくれ。
+  EN: Commander, please guide me, your arrow.
+
+Single_Passive_SSR_001.wav
+  JP: 警戒を怠るな。
+  EN: Stay sharp.
+
+Single_SpringFes_001.wav
+  JP: 指揮官、明けましておめでとう。花火大会へ誘いに来た。花火のリラックス効果はなかなか侮れないぞ。ぜひ来てくれ。
+  EN: Commander, happy New Year. I'm here to invite you to the fireworks show. Fireworks can be surprisingly relaxing—don't underestimate them. Please come.
+
+Single_SpringFes_002.wav
+  JP: 明けましておめでとう、指揮官。道中、残念ながら花火を買う機会はなかったが、メイリンと協力して小型花火を作ったんだ。仕事が終わったら、甲板へ行こう。
+  EN: Happy New Year, Commander. We didn’t get a chance to buy fireworks en route, but Meilin and I put together some small ones. Once we’re done, let’s head to the deck.
+
+Single_ThanksGiving_001.wav
+  JP: 今日来たのは他でもない、あなたへ感謝を伝えるためだ。指揮官の力になれていること、とても光栄に思っている。これは私たちで作ったカボチャパイだ。よかったら食べてもらえないだろうか。
+  EN: I came here today for one reason—to thank you. I’m honored to be of help to you, Commander. We baked this pumpkin pie; would you like some?
+
+Single_Title_001.wav
+  JP: ドールズフロントライン2 エクシリウム
+  EN: Girls' Frontline 2: Exilium
+
+Single_Valentine_001.wav
+  JP: バレンタインデーとはセイント・ヴァレンティヌスの愛を記念した日だと聞いたが、その逸話の詳細を私は知らない。指揮官に解説を頼めるだろうか。お礼にチョコレートを用意している、承諾してもらえると嬉しいのだが。
+  EN: I’ve heard Valentine’s Day commemorates the love of Saint Valentine, but I don’t know the details of the story. Commander, could you explain? I’ve prepared some chocolate as thanks; I’d be grateful if you’d accept my request.
+
+Single_Valentine_002.wav
+  JP: またこの日が来てしまったか。去年は何の日かわからなかったが、今年はチョコレートを準備してある。もちろん今回は、バレンタインについて教えてもらったお礼ではないぞ。
+  EN: So it’s that day again. I didn’t know what it was last year, but this year I’ve got chocolate ready. And no, this isn’t a thank-you for teaching me about Valentine’s Day.
+
+Single_WhiteVale_001.wav
+  JP: 私にプレゼントを？今日は大事な人へ贈る日だと聞いていたが……いや、決して拒絶しているわけでは……う、嬉しいぞ。ありがとう。
+  EN: A gift? For me? I heard today was for giving to someone special... No, I don’t mean to refuse— I-I’m happy. Thank you.
+

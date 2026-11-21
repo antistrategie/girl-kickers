@@ -1,0 +1,312 @@
+# Voice Line Translations for Lotta
+# Generated via OpenAI (gpt-4o-transcribe + gpt-5)
+# Total files: 77
+
+Series_Daily_001.wav
+  JP: 指揮官、任務に出る前に必ずマップデータを更新してください。だ、大事なことです…。
+  EN: Commander, please be sure to update the map data before deployment. I-it’s important...
+
+Series_Daily_002.wav
+  JP: わあ、これがエルマ号の中身。バチルダが見たらどんな反応するんだろう。
+  EN: Wow, so this is what’s inside the Elma. I wonder how Bathilda would react if she saw it.
+
+Series_Daily_003.wav
+  JP: なんだか悪いことが起こりそう。ネメシスさんに占ってもらおうかな。いや、考えすぎだよね。
+  EN: I’ve got a bad feeling about this. Maybe I should ask Nemesis for a reading. No, I’m overthinking it.
+
+Series_Daily_004.wav
+  JP: うーん…何か大事なことを見落としてる気が…指揮官、もう少し考える時間をください!
+  EN: Hmm... I feel like I’m missing something important... Commander, please give me a little more time to think!
+
+Series_Daily_005.wav
+  JP: いついかなる時も、あらゆる出来事に備えるべきだと私は思います。
+  EN: I believe we should be prepared for anything at all times.
+
+Series_Daily_006.wav
+  JP: キャロリックさんとネメシスさんって仲がいいんですね。え、違うんですか?ごめんなさい。
+  EN: Karolic and Nemesis seem pretty close. Wait—you’re not? Sorry.
+
+Series_Daily_007.wav
+  JP: あの、この前提出した報告書、不備があると思うので、再提出してもいいですか?
+  EN: Excuse me, I think there are errors in the report I submitted the other day. May I resubmit it?
+
+Series_Daily_008.wav
+  JP: グローザ隊長とウルリドさんって、やり方は違うけど、どちらも頼れるリーダーで、憧れです。
+  EN: Captain Groza and Ulrid may have different styles, but they’re both dependable leaders I look up to.
+
+Series_Daily_009.wav
+  JP: 指揮官、汚染エリアで農作物を作る方法を知っていますか?私の友達がずっと研究しているんです。
+  EN: Commander, do you know how to grow crops in contaminated zones? My friend's been researching it for a long time.
+
+Series_Daily_010.wav
+  JP: さっきメイリンさんとすれ違ったんですけど、すごく疲れた顔で……やっぱり様子を見てきます。
+  EN: I just ran into Meilin—she looked exhausted. I’d better go check on her.
+
+Series_Hit__VO_Lotta_Series_Tone_Positive_006.wav
+  JP: 今行きます!
+  EN: On my way!
+
+Series_Hit__VO_Lotta_Series_Tone_Positive_007.wav
+  JP: 時間がない。
+  EN: No time!
+
+Series_Hit__VO_Lotta_Single_Hit_001.wav
+  JP: まぐれだよね。
+  EN: Pure luck, huh?
+
+Series_Hitted.wav
+  JP: うん
+  EN: Yeah.
+
+Series_Kill__VO_Lotta_Single_Kill_001.wav
+  JP: やった。
+  EN: Yes!
+
+Series_Lose__VO_Lotta_Single_Lose_001.wav
+  JP: ごめんなさい。もっと慎重になるべきでした。
+  EN: I'm sorry. I should have been more careful.
+
+Series_Skill01__VO_Lotta_Single_Skill_001.wav
+  JP: 止まって。
+  EN: Stop.
+
+Series_Skill02__VO_Lotta_Single_Skill_002.wav
+  JP: 準備万端!
+  EN: All set!
+
+Series_Tone_Negative_001.wav
+  JP: うわ。
+  EN: Whoa.
+
+Series_Tone_Negative_002.wav
+  JP: 泣いちゃだめ。
+  EN: Don’t cry.
+
+Series_Tone_Positive_001.wav
+  JP: きゃ。
+  EN: Eek!
+
+Series_Tone_Positive_002.wav
+  JP: はい。
+  EN: Yes.
+
+Series_Tone_Positive_003.wav
+  JP: 頑張って。
+  EN: Good luck!
+
+Series_Tone_Positive_004.wav
+  JP: 今だ!
+  EN: Now!
+
+Series_Tone_Positive_005.wav
+  JP: こっち?
+  EN: This way?
+
+Series_Tone_Positive_006.wav
+  JP: 今行きます!
+  EN: On my way!
+
+Series_Tone_Positive_007.wav
+  JP: 時間がない。
+  EN: No time!
+
+Series_Tone_Positive_008.wav
+  JP: 了解。
+  EN: Roger.
+
+Series_Tone_Positive_009.wav
+  JP: は、はい!
+  EN: Y-Yes!
+
+Series_Tone_Positive_010.wav
+  JP: 任せてください。
+  EN: Leave it to me.
+
+Series_Ultimate__VO_Lotta_Single_Ultimate_SR_001.wav
+  JP: 今度は、引かない。
+  EN: I won’t retreat this time.
+
+Series_Up_001.wav
+  JP: 私でいいんですか。
+  EN: Are you sure about me?
+
+Series_Up_002.wav
+  JP: 本当にいいんですか?
+  EN: Are you sure about this?
+
+Series_Up_003.wav
+  JP: いい気分です。
+  EN: I'm feeling good.
+
+Series_Up_004.wav
+  JP: がんばれ、ロッタ。
+  EN: You got this, Lotta!
+
+Series_Up_005.wav
+  JP: だ、大丈夫かな。
+  EN: A-are we gonna be okay?
+
+Series_Up_006.wav
+  JP: 力がみなぎってきました。
+  EN: Power is surging through me.
+
+Series_Up_007.wav
+  JP: もっと頑張らないと。
+  EN: Gotta do better.
+
+Series_Up_008.wav
+  JP: 私を信じてください。
+  EN: Please trust me.
+
+Series_Win__VO_Lotta_Single_Win_001.wav
+  JP: リスクは全て排除されました。指揮官の役に立ててよかったです。
+  EN: All risks have been eliminated. I’m glad I could be of service, Commander.
+
+Single_Acquire_R_001.wav
+  JP: 指揮官と出会ってから、もう一年も経つんですか?楽しすぎて全然実感が湧きません。この時間がずっと続いたらいいな……
+  EN: Has it really been a whole year since I met you, Commander? I’ve been having so much fun, I can hardly believe it. I wish this could last forever...
+
+Single_Acquire_SR_001.wav
+  JP: この一年間、ちゃんと指揮官の役に立てましたか?これからも任務の前は入念に準備するので、よろしくお願いします!
+  EN: Have I been of help to you this past year, Commander? I’ll make sure I’m fully prepared before every mission, so please continue to rely on me!
+
+Single_Anniversary_001.wav
+  JP: この一年間、指揮官の活躍を間近で見られたことが何よりの喜びです。もっとゆっくり時間が進んでいれば、もっともっといろんな記録を残せたのに…
+  EN: Over the past year, seeing your achievements up close has been my greatest joy, Commander. If only time had moved more slowly, I could have recorded so much more...
+
+Single_Birthday_R_001.wav
+  JP: 大事な日だから、ちゃんと面と向かって言わないと……。指揮官、お誕生日おめでとうございます。
+  EN: It’s an important day, so I should say it to you face to face... Commander, happy birthday.
+
+Single_Birthday_SR_001.wav
+  JP: 指揮官、お誕生日おめでとうございます。ごめんなさい、ケーキ作り失敗しちゃって。でも、闇ブローカーに代わりのケーキを注文したので…はぁ…早く来てくれないかな…
+  EN: Happy birthday, Commander. Sorry—I botched the cake. But I ordered a replacement through my black-market contact, so... Sigh... I hope it gets here soon...
+
+Single_Birthday_SR_002.wav
+  JP: ええ、もう来たんですか、指揮官。お誕生日パーティーの準備がまだ……え、指揮官も準備に参加を？い、いえ、ここはやっぱり私が……今日の主役は指揮官なんですから。
+  EN: Oh, you’re here already, Commander. The birthday party preparations aren’t finished yet... Huh? You want to help too? N-no, I’ll handle it—you’re the guest of honor today, after all.
+
+Single_Children_001.wav
+  JP: たしかにステッカー集めは好きですけど、子供扱いしなくてもいいじゃないですか。一人前になろうと頑張っているんですから。
+  EN: Yeah, I like collecting stickers, but you don’t have to treat me like a kid. I’m working hard to prove myself.
+
+Single_Christmas_001.wav
+  JP: メイリンさんはミーチュ、キャロリックさんはうさ耳……指揮官に贈るクリスマスプレゼント、何がいいのかな……慎重に選ばないと……
+  EN: Meilin’s got Meechu, and Carolic has bunny ears... What should I get the Commander for Christmas, I wonder... I’ll have to choose carefully...
+
+Single_Christmas_002.wav
+  JP: 指揮官が休憩エリアにいるうちにこっそりクリスマスプレゼントを…え、えええええ!?指揮官!どうしてここに…うぅ…バレてしまいました…
+  EN: While the Commander’s in the break area, I’ll sneak a Christmas present in… Wh—whaaat!? Commander! Why are you here… Ugh… You caught me…
+
+Single_Duanwu_001.wav
+  JP: あ、指揮官。メイリンさんに頼まれて、粽用の葉っぱを洗いに行くところです。見てください、カゴいっぱいですよー。早く指揮官の食べてる姿が見たいなー。
+  EN: Ah, Commander. Meilin asked me, so I’m on my way to wash the leaves for zongzi. Look, the basket’s full! I can’t wait to see you eat, Commander.
+
+Single_Friendliness_001.wav
+  JP: 何かあればいつでも相談してくださいね。業務以外のことも相談に乗りますから。
+  EN: If you need anything, please feel free to talk to me anytime. I'm happy to help with things outside of work, too.
+
+Single_Friendliness_002.wav
+  JP: 今、時間ありますか?やっぱり大丈夫です。特に重要なことではないので。
+  EN: Do you have a moment? Actually, never mind. It’s nothing important.
+
+Single_Friendliness_003.wav
+  JP: どうしてずっと私のことを見るんですか?またか私、また変なことを言って?
+  EN: Why do you keep staring at me? Again? Did I say something weird again?
+
+Single_Friendliness_004.wav
+  JP: ごめんなさい。面白くないってよく言われるんです。私と話してもつまらないですよね。
+  EN: Sorry. People often say I’m not very interesting. I’m boring to talk to, aren’t I?
+
+Single_Friendliness_005.wav
+  JP: 人間との付き合い方は植物のお世話と同じ、気長に丁寧に。私、頑張るよ、ウルフィン。
+  EN: Dealing with people is like tending plants—patiently and gently. I’ll do my best, Ulfin.
+
+Single_Friendliness_006.wav
+  JP: 手袋を探しているんですか?はい。え?どうしていつもちょうど欲しいものを持っているのか?だって…指揮官のことをいつも見て…いえ、なんでもないです!
+  EN: Looking for gloves? Sure. Huh? How do I always have exactly what you want? Because... I’m always keeping an eye on you, Commander—no, never mind!
+
+Single_Friendliness_007.wav
+  JP: 汚染エリアは寒暖差が激しいので、防寒対策をしっかりしたほうが……ごめんなさい、くどいですよね。
+  EN: Contaminated zones have wild temperature swings, so make sure you’ve got proper cold-weather gear... Sorry, I’m nagging, aren’t I?
+
+Single_Friendliness_008.wav
+  JP: 指揮官、このステッカーたちを貼れば、不透明な容器でも中身がわかるようになりますよ。試してみてください。
+  EN: Commander, stick these on and you’ll be able to see what’s inside, even in opaque containers. Give it a try.
+
+Single_Friendliness_009.wav
+  JP: 無事に帰ってきてくださいね、指揮官。私が……みんなが待ってますから。
+  EN: Please come back safe, Commander. I... we’ll all be waiting for you.
+
+Single_Friendliness_010.wav
+  JP: 次の任務、私も一緒に行っていいですか？射撃管制コアがあるので、絶対足手纏いにはなりません。
+  EN: May I join the next mission too? I’ve got a fire-control core, so I definitely won’t slow you down.
+
+Single_Friendliness_011.wav
+  JP: 昔の持ち主と違って、指揮官は私の言うことに耳を貸してくれます。それが本当に、本当に嬉しくて。
+  EN: Unlike my previous owner, the Commander listens to me. That makes me really, really happy.
+
+Single_Friendliness_012.wav
+  JP: 今までは喋る前にいろいろ考え込むんですけど、最近は何か思いつくたびにすぐに指揮官と話したくて……指揮官もそういう気持ちになったりします?
+  EN: I used to overthink before I spoke, but lately, whenever something pops into my head I want to talk to you right away... Do you feel the same, Commander?
+
+Single_Friendliness_013.wav
+  JP: 心を開くのが遅い私に、指揮官は辛抱強く接してきてくれました。あなたじゃなかったら、きっとまた逃げてたに違いありません…。こ、これからも頑張ってついていきます!
+  EN: I’m slow to open up, but you’ve been patient with me, Commander. If it weren’t you, I’m sure I’d have run away again... I-I’ll do my best to follow your lead!
+
+Single_Login_001.wav
+  JP: 指揮官、頼まれていた資料です。言われた時間より早く終わっちゃいました。
+  EN: Commander, here are the documents you asked for. Wrapped it up ahead of schedule.
+
+Single_MidAutumn_001.wav
+  JP: 素材と餡を変えるだけで、こんなに味が変わるなんて……。メイリンさんがいろんな風味の月餅を作ってくれたんですけど、指揮官はどれが好きですか?甘いのですか?しょっぱいのですか?それとも……炭酸水?
+  EN: Who knew just changing the ingredients and filling could change the taste so much...? Meiling made mooncakes in all kinds of flavors—Commander, which do you like? Sweet? Savory? Or... sparkling water?
+
+Single_MidAutumn_002.wav
+  JP: こうして、指揮官や皆と一緒にゆっくりと昇っていくお月様を眺められる……とっても幸せで、心が落ち着きます。
+  EN: Being able to watch the moon slowly rise like this with you and everyone, Commander... It makes me so happy, and it really calms me.
+
+Single_NewYear_001.wav
+  JP: 今年はもっと自由で頼もしい人形になれますように。それから、指揮官の旅路がいつまでも順調でありますように。
+  EN: I hope I can become a freer, more dependable doll this year. And may the Commander's journey always go smoothly.
+
+Single_NewYear_002.wav
+  JP: 指揮官、このテラリウムの植物、新しい芽が出ていますよ。新しい希望が新しい年に生まれたのですから、きっと吉兆が訪れますよね。
+  EN: Commander, the plant in this terrarium is sprouting new shoots. With new hope born in the new year, it’s bound to be a good omen, right?
+
+Single_Obon_001.wav
+  JP: 指揮官、今日この後時間取れますか?視覚モジュールに映らないものがいるかもと思ったら怖くて…しばらく一緒にいてもいいですか?
+  EN: Commander, do you have some time later today? The thought there might be something my visual module can’t pick up scares me… Could you stay with me for a while?
+
+Single_Obtain_SR_001.wav
+  JP: これがエルモ号?こんな迫力のある乗り物は初めてです。写真撮ってもいいですか?
+  EN: Is this the Elmo? I’ve never seen such an impressive vehicle. May I take a photo?
+
+Single_SpringFes_001.wav
+  JP: メイリンさんから、新年は祝福を送るものだと聞きました。明けましておめでとうございます、指揮官。今年も幸せと健康でありますように。初めての祝福です。きっとご利益がありますよ。
+  EN: I heard from Meilin that it’s customary to send blessings on New Year’s. Happy New Year, Commander. Wishing you happiness and good health this year. It’s my first time giving a blessing—I’m sure it’ll bring you good fortune.
+
+Single_SpringFes_002.wav
+  JP: その…指揮官、私、福って書かれたステッカーを集めていまして、よかったら少しいりますか。指揮官の運がよくなりますように。
+  EN: Um... Commander, I’ve been collecting stickers with the character for good fortune—would you like a few? I hope they bring you good luck, Commander.
+
+Single_ThanksGiving_001.wav
+  JP: 指揮官、私をエルモ号に乗せてくれてありがとうございます。それから、それから…ああ、まだまだ感謝したいことがいっぱいある…全部伝えたいので、ゆっくり聞いてくれますか?
+  EN: Commander, thank you for having me aboard the Elmo. And, and... ah, there are still so many things I want to thank you for... I want to tell you all of them, so would you hear me out?
+
+Single_Title_001.wav
+  JP: ドールズフロントライン2 エクシリウム
+  EN: Girls’ Frontline 2: Exilium
+
+Single_Valentine_001.wav
+  JP: 友達から、自分の気持ちは素直に伝えるべきだと言われたことがあります。今の私の気持ちを詰めたチョコ、エルマ号のどこかに置きましたので、必ず見つけてくださいね、指揮官。
+  EN: A friend once told me I should be honest about my feelings. I put all my feelings into some chocolate and left it somewhere aboard the Elma, so please be sure to find it, Commander.
+
+Single_Valentine_002.wav
+  JP: 指揮官、一緒に苗床へ行きませんか?えっと、種を用意したので、特別な日の記念に指揮官と植えたいんです。
+  EN: Commander, want to head to the garden bed with me? Um, I’ve got some seeds ready, and I’d like to plant them with you to mark this special day.
+
+Single_WhiteVale_001.wav
+  JP: こ、こんなのもらっていいんですか?ありがとうございます。幸せすぎて幻覚じゃないか心配なくらいです。
+  EN: C-Can I really have this? Thank you. I’m so happy I’m worried I’m imagining it.
+
