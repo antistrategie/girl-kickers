@@ -19,6 +19,7 @@ DOLLS = {
     "galilarm": {"gfl2": "LittaraSR"},
     "ls26": {"gfl2": "BalthildeSSR"},
     "graythorn": {"gfl2": "PhaetusaSSR"},
+    "ksvk": {"gfl2": "DusevnyjSSR"},
 }
 
 UNITS = {

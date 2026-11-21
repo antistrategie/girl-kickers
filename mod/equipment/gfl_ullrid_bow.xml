@@ -39,7 +39,7 @@
         unlockCost="0"
         tooltip="@WEAP-ULLRID-BOW-NAME"
         description="@WEAP-ULLRID-BOW-DESC"
-        img="data/models/signatures/ak15_ui.dds"
+        img="data/models/signatures/gfl_ullrid_bow_ui.dds"
         animationSet="gfl_ullrid_bow"
     >
         <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />

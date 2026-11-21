@@ -222,10 +222,10 @@ def extract(names):
 
 # ------------------------------------------------------------ stage 2: build and export (blender)
 def blender_main(names, rebuild, renders):
-    import addon_utils
+    sys.path.insert(0, os.path.join(REPO, "tools"))
+    import khm_addon
 
-    if "khm" not in dir(bpy.ops.export_scene):
-        addon_utils.enable("khm_tools")
+    khm_addon.enable()
     os.makedirs(PREVIEW, exist_ok=True)
     for name in names:
         blend = os.path.join(ROOT, name + ".blend")
@@ -311,9 +311,13 @@ def build(name):
                 p = f(nodes[node])
                 helper(hname, (p.x, 0, p.z), (0, 0, -90))
         ik_x = row.get("ik_x", 0.27)
+        if "ik_z" in row:
+            under = f((0, row["ik_z"], 0)).z
+        else:
+            under = handguard_underside(verts, ik_x, muzzle.z)
         helper(
             "IKHandL",
-            (ik_x, 0, handguard_underside(verts, ik_x, muzzle.z) - IK_BELOW),
+            (ik_x, 0, under - IK_BELOW),
             (90, 0, 0),
         )
     # One collision volume, as on Hare and the roster's guns.

@@ -7645,7 +7645,7 @@
             unlockCost="0"
             tooltip="@WEAP-M1SUPER90-NAME"
             description="@WEAP-M1SUPER90-DESC"
-            img="data/models/signatures/type97s_ui.dds"
+            img="data/models/signatures/m1super90_ui.dds"
             animationSet="rifle"
         >
             <MobilityModifiers
@@ -7743,7 +7743,7 @@
             unlockCost="0"
             tooltip="@WEAP-GALILARM-NAME"
             description="@WEAP-GALILARM-DESC"
-            img="data/models/signatures/hk416_ui.dds"
+            img="data/models/signatures/galilarm_ui.dds"
             animationSet="rifle"
         >
             <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
@@ -7815,6 +7815,106 @@
     <!-- LS/26 BATHILDE -->
 
     <!-- KSVK DUSHEVNAYA -->
+
+        <Bind eqp="GFL-WEAP-KSVK">
+            <to name="127x108FMJ_GFL_KSVK" />
+
+            <to name="scope_GFL_IronSights" />
+            <to name="scope_GFL_RedDot" />
+            <to name="scope_GFL_Holosight" />
+            <to name="scope_GFL_M68CCO" />
+            <to name="scope_GFL_M150RCO" />
+            <to name="scope_GFL_HoloMag3x" />
+            <to name="scope_GFL_SpecterDR" />
+            <to name="scope_GFL_LPVO_6X" />
+            <to name="scope_GFL_LPVO_8X" />
+            <to name="scope_GFL_LROMK4_3_10X" />
+            <to name="scope_GFL_LROMK6_3_18X" />
+            <to name="scope_GFL_LROPM_5_25X" />
+
+        </Bind>
+
+        <Firearm
+            name="GFL-WEAP-KSVK"
+            inventoryBinding="PrimaryWeapon"
+            category="sniper"
+            unlockCost="0"
+            tooltip="@WEAP-KSVK-NAME"
+            description="@WEAP-KSVK-DESC"
+            img="data/models/signatures/ksvk_ui.dds"
+            animationSet="rifle"
+        >
+            <MobilityModifiers
+                moveSpeedModifierPercent="0"
+                turnSpeedModifierPercent="0"
+            />
+            <ConcealmentModifier add="-8" />
+
+            <RenderObject3D
+                model="data/models/signatures/ksvk.khm"
+                attachSlot="prop_back_rifle"
+                skipGOSSAO="true"
+                diffuseTex="data/models/signatures/ksvk.dds"
+            />
+
+            <ModifiableParams
+                numPellets="1"
+                roundsPerMagazine="5"
+                closedBolt="1"
+                cyclicReload="0"
+                reloadTime="2100"
+                reloadEmptyTime="2200"
+                changeInTime="0"
+                changeOutTime="0"
+                readyTime="360"
+                guardTime="160"
+                accuracyStart="180"
+                accuracyEnd="180"
+                accuracyStartDist="4"
+                accuracyEndDist="50"
+                suppressionScale="8"
+                suppressArea="1"
+            />
+
+            <Params
+                caliberInfoText="@firearm_caliber_127x108_name"
+                operationInfoText="@firearm_operation_boltaction_name"
+                ejectingShellEntity="BulletCasingLarge"
+                magazineEntity="dragunov_mag"
+                ai_rangeMin="10.0"
+                ai_rangeOptimal="50.0"
+                ai_rangeMax="100.0"
+                ai_stopWhenShooting="true"
+            />
+
+            <AttackTypes>
+
+                <AttackType name="GFL_CQC_KSVK" rangeMeters="4" />
+                <AttackType name="GFL_Near_KSVK" rangeMeters="8" />
+                <AttackType name="GFL_Close_KSVK" inCoverOverride="GFL_CloseMounted_KSVK" rangeMeters="12" />
+                <AttackType name="GFL_Medium_KSVK" inCoverOverride="GFL_MediumMounted_KSVK" rangeMeters="16" />
+                <AttackType name="GFL_MedEdge_KSVK" inCoverOverride="GFL_MedEdgeMounted_KSVK" rangeMeters="20" />
+                <AttackType name="GFL_Extended_KSVK" inCoverOverride="GFL_ExtendedMounted_KSVK" rangeMeters="9999" />
+
+            </AttackTypes>
+
+            <MuzzleFlash lightTemplate="ShotLightLarge" tracerTemplate="Tracer_Rifle">
+                <Flare particles="FX_MUZZLE_FLASH_RIFLE_01" />
+                <Flare particles="FX_MUZZLE_FLASH_RIFLE_02" />
+                <Flare particles="FX_MUZZLE_FLASH_RIFLE_03" />
+                <Flare particles="FX_MUZZLE_FLASH_RIFLE_04" />
+            </MuzzleFlash>
+
+            <Sounds>
+                <Equip name="rifle_eqp" />
+                <Unequip name="rifle_neqp" />
+                <Reload name="rifle_reld" />
+                <ReloadEmpty name="rifle_reldempt" />
+                <Fire name="pkm_fire" />
+                <ShellDrop name="rifle_shell_drop" />
+                <Empty name="gen_empty" />
+            </Sounds>
+        </Firearm>
 
     <!-- GRAYTHORN PHAETUSA -->
 

@@ -11,6 +11,8 @@ origin    where the right hand grips, in the GFL2 weapon's own (Unity) coordinat
 ik_x      how far ahead of the grip the left hand holds a gun, in metres. The game's rifle aim
           clip puts the left wrist about 0.26 ahead of Prop_R, and the roster's guns sit
           between 0.10 and 0.29.
+ik_z      the handguard's underside at ik_x, in the GFL2 weapon's own height (Unity y). Only
+          needed when the slice at ik_x misses it, as on a long tube with no vertices midway.
 roll      blades only: degrees about the blade axis that lay it flat like the vanilla sword.
 
 These are the starting points. Once a weapon's .blend exists it is the source of truth: nudge
@@ -35,6 +37,9 @@ WEAPONS = {
         "origin": (-0.282, -0.07),
         "ik_x": 0.27,
     },
+    # Dushevnaya's KSVK is a bullpup: the left hand holds the rod under the barrel, which has
+    # vertices only at its ends.
+    "ksvk": {"gfl2": "DusevnyjSR01", "kind": "gun", "ik_x": 0.27, "ik_z": 0.01},
     # Blades: GFL2 puts the origin mid-blade. These sit 0.1 m ahead of the pommel, as on Hare.
     "pluedge": {
         "gfl2": "UllridSR01",

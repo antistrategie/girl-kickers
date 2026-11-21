@@ -380,4 +380,11 @@
         gender="0"
         customName="PHAETUSA"
     />
+    <Portrait
+        tex="data/textures/portraits/gfl_ksvk.dds"
+        unit="GFL-UNIT-DOLLCOM"
+        class="GFL-DOLL-KSVK"
+        gender="0"
+        customName="DUSHEVNAYA"
+    />
 </HumanIdentities>

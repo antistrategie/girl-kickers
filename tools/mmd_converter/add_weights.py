@@ -7,6 +7,9 @@ This script:
 3. Transfers weights using Blender's Data Transfer modifier
 4. Saves the result
 
+With --keep-weights (after prepare_mmd.py --keep-weights) the mesh already has DK2 weights
+from the model's own skeleton, so step 3 is skipped and the mesh just gets the armature.
+
 Note: For better results, open the .blend file in Blender and use
 Voxel Heat Diffuse Skinning addon manually.
 """
@@ -14,10 +17,12 @@ Voxel Heat Diffuse Skinning addon manually.
 import sys
 from pathlib import Path
 
-import addon_utils
 import bpy
 
 SCRIPT_DIR = Path(__file__).parent
+sys.path.insert(0, str(SCRIPT_DIR.parent))
+import khm_addon
+
 OUTPUT_DIR = SCRIPT_DIR / "output"
 
 
@@ -30,6 +35,7 @@ def get_args():
     if "--" in argv:
         argv = argv[argv.index("--") + 1 :]
 
+    keep_weights = "--keep-weights" in argv
     for i, arg in enumerate(argv):
         if arg == "--blend" and i + 1 < len(argv):
             blend_path = argv[i + 1]
@@ -43,7 +49,7 @@ def get_args():
             "No reference KHM specified. Use --reference /path/to/reference.khm"
         )
 
-    return blend_path, reference_khm
+    return blend_path, reference_khm, keep_weights
 
 
 def cleanup_existing_armatures_and_collisions():
@@ -77,12 +83,12 @@ def import_khm_armature_and_mesh(khm_path, target_mesh_name):
     # Clean up any existing armatures and collisions first
     cleanup_existing_armatures_and_collisions()
 
-    # Enable khm_tools addon
-    addon_utils.enable("khm_tools")
+    khm_addon.enable()
 
     # Import the KHM
-    import_op = getattr(bpy.ops.khm, "import")
-    import_op(filepath=khm_path)
+    from khm_tools import import_khm
+
+    import_khm.load(None, bpy.context, khm_path)
 
     # Find the imported armature and mesh
     armature = None
@@ -160,7 +166,7 @@ def clean_vertex_groups(mesh, armature):
 
 
 def main():
-    blend_path, reference_khm = get_args()
+    blend_path, reference_khm, keep_weights = get_args()
 
     print(f"\n{'=' * 60}")
     print("Add DK2 Armature and Weights")
@@ -190,7 +196,17 @@ def main():
         reference_khm, mesh.name
     )
 
-    if source_mesh:
+    if keep_weights:
+        missing = [g.name for g in mesh.vertex_groups if g.name not in armature.data.bones]
+        if missing:
+            raise ValueError(f"vertex groups with no DK2 bone: {', '.join(missing)}")
+        mesh.parent = armature
+        mod = mesh.modifiers.new(name="Armature", type="ARMATURE")
+        mod.object = armature
+        if source_mesh:
+            bpy.data.objects.remove(source_mesh, do_unlink=True)
+        print("\nKept the mesh's own weights")
+    elif source_mesh:
         print("\nTransferring weights from reference mesh...")
         success = transfer_weights_data_transfer(mesh, source_mesh, armature)
 
@@ -225,7 +241,7 @@ def main():
         print(f"Collision: {collision_mesh.name} (parented to {mesh.name})")
     print("\nNext steps:")
     print(f"1. Open {blend_path} and check weights")
-    print(f"2. Export to KHM: mod/models/dolls/{mesh.name}.khm")
+    print(f"2. Select the armature and export to KHM: mod/models/dolls/{mesh.name}.khm")
     print(f"3. Convert {mesh.name}.png to DDS")
     print(f"{'=' * 60}\n")
 

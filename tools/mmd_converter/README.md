@@ -29,6 +29,14 @@ blender --background --python tools/mmd_converter/prepare_mmd.py -- --pmx /path/
 
 Output goes to `tools/mmd_converter/output/`.
 
+Options:
+
+- `--keep-weights` keeps the model's own MMD skin weights and maps them onto the DK2 skeleton (`mmd_weights.py`). Body bones map by their standard MMD names, hair, hats and bags follow their parent chain, and cloth chains (capes, skirts) get smooth weights by height: chest, then pelvis, then up to half thigh at the knee. This beats a transfer from a reference doll whenever the outfit differs (a long coat over the legs picks up weights from both thighs and wobbles). Pair it with `add_weights.py --keep-weights`.
+- `--drop-materials Emotion` deletes faces by material name prefix first, e.g. the blush and tear overlays in GFL2 rips.
+- `--name ksvk` names the output (defaults to a cleaned-up PMX name).
+
+Faces whose UVs collapse to a point or a line are left out of the island scale averaging, so they can't blow up and fill the atlas.
+
 ### add_weights.py
 
 Adds a DK2 armature and transfers weights from a reference KHM model:
@@ -41,6 +49,8 @@ Adds a DK2 armature and transfers weights from a reference KHM model:
 ```bash
 blender --background --python tools/mmd_converter/add_weights.py -- --blend output/model.blend --reference /path/to/reference.khm
 ```
+
+With `--keep-weights` it keeps the mesh's own weights and only adds the armature, helpers and collision.
 
 For better weight results, open the .blend in Blender and use Voxel Heat Diffuse Skinning manually instead of the automatic Data Transfer.
 

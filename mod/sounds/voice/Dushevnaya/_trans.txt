@@ -1,0 +1,316 @@
+# Voice Line Translations for Dushevnaya
+# Generated via OpenAI (gpt-4o-transcribe + gpt-5)
+# Total files: 78
+
+Lobby_Welcome.wav
+  JP: 指揮官、今日も共に世界を救う英雄になるか?
+  EN: Commander, ready to be world-saving heroes together again today?
+
+Series_Battle_Start__VO_Dusevnyj_Series_Tone_Positive_004.wav
+  JP: 開始。
+  EN: Commence.
+
+Series_Chosen_Auto__VO_Dusevnyj_Series_Up_001.wav
+  JP: 期待はするなよ。
+  EN: Don’t get your hopes up.
+
+Series_Chosen__VO_Dusevnyj_Series_Up_003.wav
+  JP: いいのか?
+  EN: You sure?
+
+Series_Daily_001.wav
+  JP: 空の調光は……ふむ、暖かくて明るい。のんびり過ごすにはいい日だ。
+  EN: The sky’s light is… hmm, warm and bright. A good day to relax.
+
+Series_Daily_002.wav
+  JP: おはよう、指揮官。金色の剣鋒が虚空を再び穿った。これも警告なのかもしれんな。
+  EN: Good morning, Commander. The golden blade pierced the void again. Might be another warning.
+
+Series_Daily_003.wav
+  JP: エンジンが唸り、車輪がコンコンと道へ進んでいく。指揮官、我は周りを警戒していたんだ。
+  EN: The engine’s roaring, wheels clattering down the road. Commander, I’ve been keeping an eye on our surroundings.
+
+Series_Daily_004.wav
+  JP: こんにちは、指揮官。今日もやる気満々か?うむ、定めの刻限が訪れる前に、精一杯足掻くといい。
+  EN: Hello, Commander. Raring to go today? Indeed. Before the appointed hour is upon us, struggle with all your might.
+
+Series_Daily_005.wav
+  JP: 何？我は別に惚けてなどいない。考え事をしていただけだ。……うむ、この世界の未来と命運の行き着く先についてな。
+  EN: What? I was not spacing out. I was merely thinking—about this world’s future, and where its fate ultimately leads.
+
+Series_Daily_006.wav
+  JP: 我はただ管の神に導かれるがまま様々な楽器を試しているだけだ。あまり期待しないでもらえるか?
+  EN: I’m just trying out all kinds of instruments as the god of pipes guides me. Don’t get your hopes up.
+
+Series_Daily_007.wav
+  JP: 指揮官、汝のところにギターを弾ける人形がいると聞いた。その…汝の立ち合いの下グループを組ませて…いや、何も聞かなかったことにしてくれ。
+  EN: Commander, I heard you have a doll who can play guitar. Um… with you supervising, I was hoping we could form a band… No—forget I said anything.
+
+Series_Daily_008.wav
+  JP: ああ、指揮官。今、我の心が赴くがままに絵を描いていたところだ。これか?狡猾で寡黙とした大地の上をさまよい、苦悶する幽霊の絵だ。
+  EN: Ah, Commander. I was just painting as my heart willed. This? A painting of a tormented ghost wandering a treacherous, silent land.
+
+Series_Daily_009.wav
+  JP: 肉体を手入れし、魂の健康を保つことが流行っているようだな。同じ方法で魂の空白を補えないだろうか。
+  EN: Looks like taking care of the body and keeping the soul healthy is in fashion. Could we fill the void in the soul the same way?
+
+Series_Daily_010.wav
+  JP: 我の装束について?ヒーローのキャラクターに合わせて作っただけだ。もし変だというなら…素朴な防具にすることも可能だぞ。
+  EN: About my outfit? I just made it to match the Hero’s character. If you think it looks odd… I can always switch to plain armor.
+
+Series_Die__VO_Dusevnyj_Series_Tone_Negative_002.wav
+  JP: バカな。
+  EN: Impossible.
+
+Series_Hit__VO_Dusevnyj_Series_Tone_Positive_005.wav
+  JP: 完了。
+  EN: Done.
+
+Series_Hit__VO_Dusevnyj_Series_Tone_Positive_006.wav
+  JP: これならどうだ。
+  EN: How about this?
+
+Series_Hit__VO_Dusevnyj_Series_Tone_Positive_007.wav
+  JP: 逃げられると思うな。
+  EN: Don't think you can get away.
+
+Series_Hit__VO_Dusevnyj_Single_Hit_001.wav
+  JP: 運命を受け入れるがいい。
+  EN: Accept your fate.
+
+Series_Hitted__VO_Dusevnyj_Series_HittedLast.wav
+  JP: うえっ
+  EN: Urk!
+
+Series_Kill__VO_Dusevnyj_Single_Kill_001.wav
+  JP: 決まっていた未来だ。
+  EN: The future was already decided.
+
+Series_Lose__VO_Dusevnyj_Single_Lose_001.wav
+  JP: 空白のあるものでは、やはり皆の期待には応えられないというのか。
+  EN: So you’re saying anything incomplete really can’t live up to everyone’s expectations after all?
+
+Series_Set_Click__VO_Dusevnyj_Series_Up_008.wav
+  JP: 静寂に耳を澄ます。
+  EN: Listening to the silence.
+
+Series_Set_Fall__VO_Dusevnyj_Series_Up_007.wav
+  JP: 湧き立つ力。
+  EN: Power surging!
+
+Series_Skill01__VO_Dusevnyj_Single_Skill_001.wav
+  JP: 勝利の呼び声だ。
+  EN: Victory calls.
+
+Series_Skill02__VO_Dusevnyj_Single_Skill_002.wav
+  JP: 未来は定まった。
+  EN: The future is set.
+
+Series_Tone_Negative_001.wav
+  JP: うん。
+  EN: Yeah.
+
+Series_Tone_Positive_003.wav
+  JP: 命中。
+  EN: Hit!
+
+Series_Tone_Positive_005.wav
+  JP: 完了。
+  EN: Done.
+
+Series_Tone_Positive_006.wav
+  JP: これならどうだ。
+  EN: How about this!
+
+Series_Tone_Positive_007.wav
+  JP: 逃げられると思うな。
+  EN: Don't think you can get away.
+
+Series_Tone_Positive_008.wav
+  JP: 運命の玉だ。
+  EN: The orb of fate.
+
+Series_Tone_Positive_009.wav
+  JP: 止まれ。
+  EN: Halt!
+
+Series_Tone_Positive_010.wav
+  JP: まだ諦めないのか?
+  EN: Still not giving up?
+
+Series_Ultimate__VO_Dusevnyj_Single_Ultimate_SSR_001.wav
+  JP: これは鉄槌の重さだ。
+  EN: That's the weight of the hammer.
+
+Series_Up_002.wav
+  JP: 執行猶予する者。
+  EN: The Repriever.
+
+Series_Up_004.wav
+  JP: 見失ってはだめだ。
+  EN: Don't lose them!
+
+Series_Up_005.wav
+  JP: 運命の采決。
+  EN: Fate’s judgment.
+
+Series_Up_006.wav
+  JP: 分岐点は今まさにきらめいている。
+  EN: At this very moment, the turning point is gleaming.
+
+Series_Win__VO_Dusevnyj_Single_Win_001.wav
+  JP: なんてことない勝利だが、休む理由には丁度いいだろ?
+  EN: Easy win, but the perfect excuse to take a breather, right?
+
+Single_Acquire_R_001.wav
+  JP: 汝は夜の彼方を目指しているのだろう。もし汝が望むなら、我も静寂なる暗闇の中を共に歩み、希望の彼方を探し求めよう。
+  EN: You seek what lies beyond the night. If you wish it, I will walk with you through the silent darkness, and together we shall search for the far side of hope.
+
+Single_Acquire_SSR_001.wav
+  JP: この一年、メンタル情報を失ってしまうような悪夢に遭わなくて助かった。やはり幸福は指揮官のいるところに存在しているのだな。
+  EN: This past year, I was spared those nightmares that would have erased my memories. It seems happiness truly resides wherever the Commander is.
+
+Single_Anniversary_001.wav
+  JP: そうか、過去を追い求める道に立ち、もうそんなにも経つのだな。だが、我はこれからも諦めないぞ。
+  EN: I see—it's been so long since I set out on this path, chasing the past. Yet I shall not give up.
+
+Single_Birthday_R_001.wav
+  JP: この特別な日に祝福を受ければ、ダイヤモンドの心に入っていたあらゆるひびが修復されるそうだな。指揮官、汝の運命が世界に祝福されることを願おう。
+  EN: If one receives a blessing on this special day, it is said every crack in a heart of diamond shall be mended. Commander, may your destiny be blessed by the world.
+
+Single_Birthday_SSR_001.wav
+  JP: 指揮官、これをつけてくれ。紙で作った冠だ。王になった感覚を汝の血中から感じることができるぞ。ただし、一日限定の王だがな。
+  EN: Commander, put this on. It’s a paper crown. You’ll feel the thrill of kingship coursing through your veins—only for a day, though.
+
+Single_Birthday_SSR_002.wav
+  JP: 今日は時の特異点、つまり、汝の誕生日だ。主役の特権として願いを聞いてやろう。我に出来ることであれば必ずや叶えてみせるぞ。
+  EN: Today is a temporal singularity—namely, your birthday. As the guest of honor, state your wish. If it is within my power, I shall grant it without fail.
+
+Single_Children_001.wav
+  JP: 人形に年齢の概念はない。であるからに、人形は皆、大人であると同時に子供でもある。これは詭弁ではないぞ。記念日を楽しむ権利を求める正当な理由だ。
+  EN: We dolls have no concept of age. Therefore, every doll is both an adult and a child at once. This isn’t sophistry. It’s a legitimate reason to claim our right to enjoy anniversaries.
+
+Single_Christmas_001.wav
+  JP: ああ、指揮官。我は今、カズーでクリスマスソングを吹こうとしていたところだ。それにしても、なぜこいつは地獄から届いたような禍々しい音しか出せんのだ?
+  EN: Ah, Commander. I was just about to play a Christmas song on this kazoo. Still, why does this thing only make an ominous noise, like it came straight from hell?
+
+Single_Christmas_002.wav
+  JP: 窓、よし。ダクト、よし。今年もいい子にしてきたのだ。きっとプレゼントをもらえるはずだ。ん?我のほしいものなんて聞いてどうしたのだ、指揮官?
+  EN: Window, clear. Vent, clear. I’ve been good this year, too. I’m sure I’ll get a present. Hm? Why are you asking what I want, Commander?
+
+Single_Duanwu_001.wav
+  JP: 干し芋?分かったぞ、腐りにくい植物の葉で主食と様々なおかずを包んだ、冒険には欠かせない兵糧だろ?うむ。ではできる限り多く作ろう。
+  EN: Dried sweet potatoes? I get it—an indispensable adventurer’s field ration: staple and assorted sides wrapped in hardy, slow-to-spoil leaves, right? Very well. Then let’s make as many as we can.
+
+Single_Friendliness_001.wav
+  JP: こんにちは、指揮官。できるなら、我の宇宙との対話を邪魔しないでくれるか?
+  EN: Greetings, Commander. If possible, do not disturb my communion with the cosmos.
+
+Single_Friendliness_002.wav
+  JP: ああ、指揮官、ちょうどいいところに。手を貸してはもらえぬだろうか。最悪の精霊の手から、我のパーツの寿命を奪い返してほしいのだ。
+  EN: Ah, Commander—perfect timing. Might I request your aid? I need you to reclaim the lifespan of my components from that accursed spirit’s grasp.
+
+Single_Friendliness_003.wav
+  JP: 指揮官、物を落としているぞ。しっかり持て。落ちたものの泣き声が、一日中我の耳に届いてかなわんのだ。
+  EN: Commander, you’re dropping your gear. Hold it fast. The lament of fallen things reaches my ears all day, and I cannot abide it.
+
+Single_Friendliness_004.wav
+  JP: ああ指揮官、今回はこれを持ってきた。朝日から接吻を受けた新鮮な野菜。リーズナブルで冒険には欠かせない品物だ。
+  EN: Ah, Commander, I brought these this time. Fresh vegetables kissed by the morning sun. Affordable and a must-have for any adventure.
+
+Single_Friendliness_005.wav
+  JP: はあ……何、メンタルモジュールが少々熱を帯びていただけだ。心配には及ばぬ。この程度の熱で、人形の冷たい身体は溶けないからな。
+  EN: Sigh... It’s nothing—my mental module just ran a little hot. No need for concern. Heat like this won’t melt a doll’s cold body.
+
+Single_Friendliness_006.wav
+  JP: 指揮官、今日も共に世界を救う英雄になるか?では、助けが必要そうな人々を探すとしよう。
+  EN: Commander, ready to be heroes and save the world together again today? Then let’s go find people who need our help.
+
+Single_Friendliness_007.wav
+  JP: まさか汚染エリアでも油絵のような景色が見られるとは……。だがあれもまた、時間と共に剝がれ、白くなってしまうのだろうな。
+  EN: Never thought I’d find an oil‑painting view in a contaminated zone... But in time, that’ll peel away and bleach white too.
+
+Single_Friendliness_008.wav
+  JP: 暗闇の中を一人突き進む旅人には、苦難と孤独が伴う。もし悩みがあれば、我に洗いざらい打ち明けるがよい。
+  EN: For the traveler pressing on alone through the dark, hardship and solitude are constant companions. If something troubles you, confide in me—hold nothing back.
+
+Single_Friendliness_009.wav
+  JP: 過去が取り戻せぬなら、これからの運命を汝と共に紡いでいこう。我はそう決めたぞ、指揮官。
+  EN: If the past cannot be reclaimed, then we shall weave the fate to come together. So I have decided, Commander.
+
+Single_Friendliness_010.wav
+  JP: この絵か？これは怪人と残り火の迷宮の中で夢魔に誘惑される旅人の絵だ。縁起のいい絵だぞ。
+  EN: This painting? It’s a traveler being seduced by a succubus in The Fiend and the Labyrinth of Embers. Brings good luck.
+
+Single_Friendliness_011.wav
+  JP: 運命に選ばれし指揮官よ、己の物語を汝はどのように綴るつもりだ?我はとても楽しみにしている。汝の傍で見届けさせてはもらえぬか?
+  EN: O commander chosen by fate, how will you pen your own tale? I await it with great anticipation. Might I stand at your side to witness it?
+
+Single_Friendliness_012.wav
+  JP: シラブル自体に意味はない。それを奏でる者が意味を与えるのだ。わからなくとも問題はない。指揮官の言葉が我にとって重要だということさえ伝われば、それでよい。
+  EN: The syllables themselves are meaningless. It is the one who intones them who gives them meaning. You need not understand. So long as it conveys that the commander’s words are of import to me, that will suffice.
+
+Single_Friendliness_013.wav
+  JP: 指揮官、グリフィンにいた時のプライベートがしまわれた時の欠片をもらえるだろうか。奪われたあの時間の中で、我は今のように汝のそばに立っていたのだろうか。
+  EN: Commander, might I be granted a fragment from when my private memories were sealed at Griffin? In those stolen hours, did I stand by thy side as I do now?
+
+Single_Login_001.wav
+  JP: 今日やることは運命の書に記してある。
+  EN: What we do today is written in the Book of Fate.
+
+Single_MidAutumn_001.wav
+  JP: 指揮官、汝にこれを。この菓子を食べれば、月に夜の眷属として認められ、月の加護を一年中受けられるそうだ。
+  EN: Commander, this is for thee. Eat this confection, and the Moon will acknowledge thee as kin of the night, and thou shalt receive the Moon’s blessing all year round, so it is said.
+
+Single_MidAutumn_002.wav
+  JP: また満月の日が来たか。今年は月の祝福を授かった菓子を我が直々に作ってきた。今宵はこいつを頂きながら共に月見でもどうだ。
+  EN: The full moon is upon us again. This year, I myself have prepared moon-blessed confections. Tonight, shall we share them as we gaze at the moon together?
+
+Single_NewYear_001.wav
+  JP: 今年の目標か……うむ、宇宙の最果てを見つける、これにしよう。悪くなさそうだろ?
+  EN: This year’s goal, huh... Yeah, I’ll go with finding the edge of the universe. Not bad, right?
+
+Single_NewYear_002.wav
+  JP: 運命に祝福されし指揮官よ、一年にも及ぶ旅路、ご苦労であった。先はまだ長いが、ひとまずこの記念すべき日を祝うとしよう。
+  EN: Commander, favored by fate—well done on your year-long journey. The road ahead is still long, but for now, let us celebrate this momentous day.
+
+Single_Obon_001.wav
+  JP: 回想とは、過去を持つ者に許された特権だ。もしもある日、我が回想する資格を手に入れたら……ウルリドたちや指揮官とは、別れなくてはならなくなるだろう。だが我は、その因果を断ち切ってみせる。
+  EN: To reminisce is a privilege granted only to those with a past. If the day ever comes when I earn the right to reminisce... I would have to part ways with Ulrid and the Commander. But I shall break that chain of fate.
+
+Single_Obtain_SSR_001.wav
+  JP: 見えるか?火光が暗闇からほとばしっている。そして我はここに立つ!
+  EN: Can you see it? Flames erupt from the darkness. And here I stand!
+
+Single_Passive_SSR_001.wav
+  JP: 不幸なやつだ。
+  EN: Unlucky bastard.
+
+Single_SpringFes_001.wav
+  JP: 今夜の計画？料理の準備に祈り、新しい防具の装着。これらは冒険の準備とみなせる。だが、その下にあるゲイヒーローとはなんだ？まさか、冒険の無事を祈る儀式なのか？
+  EN: Tonight’s plan? Prep the food, say a prayer, and don new armor. All prep for the adventure. But what’s this Gay Hero underneath? Don’t tell me it’s a ritual to pray for a safe journey?
+
+Single_SpringFes_002.wav
+  JP: 聞け！運命のルーレットに刻まれし新時代の祝福を！指揮官、春節あけましておめでとう。今年もよろしく頼むぞ。
+  EN: Listen! The new era’s blessing, etched upon fate’s roulette wheel! Commander, happy Lunar New Year. I’m counting on you again this year.
+
+Single_ThanksGiving_001.wav
+  JP: 指揮官?我は今運命を讃えていたところだ。我を空白の過去へ押しとどめずにいてくれたことに感謝してな。それと、指揮官と再会させてくれたことにも。
+  EN: Commander? I was just praising fate—thanking it for not keeping me trapped in an empty past, and for letting me reunite with you.
+
+Single_Title_001.wav
+  JP: ドールズフロントライン2 エクシリウム
+  EN: Girls’ Frontline 2: Exilium
+
+Single_Valentine_001.wav
+  JP: 一般人が今日を思うがまま過ごせるよう、英雄は役割を果たし続けねばならない。だが、指揮官が一緒なら喜んでそうしよう。
+  EN: So civilians can go about their day as they please, heroes must keep doing their part. With you at my side, Commander, I’ll gladly do so.
+
+Single_Valentine_002.wav
+  JP: ふっふっふ、今日も幸せに満ちたいい日だな。共にこの世界を守り続けていたのだ。今日くらいは…共に楽しんでいかないか、指揮官。
+  EN: Heh heh heh. Another day brimming with happiness. We’ve kept this world safe together. Just for today… how about we enjoy it together, Commander?
+
+Single_WhiteVale_001.wav
+  JP: 指揮官、この肖像画は、我が勇者として冒険の仲間へ送るプレゼントである。うむ、それはチョコレートで描かれている。食べるかどうかは、汝が決めるがよい。
+  EN: Commander, as a hero, I present this portrait to my companions-in-adventure. Indeed, it’s painted in chocolate. Whether to eat it is yours to decide.
+

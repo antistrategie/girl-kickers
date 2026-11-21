@@ -49,3 +49,10 @@
 @DOLL-GRAYTHORN-DESC=Gentle and accepting like the spring wind, sharp and aloof, like cold steel; the former is called Phaetusa, while the latter is Sweeper. Of these two souls who inhabit the same frame, one is humanity's finest guardian, while the other is a fighting corpse from Sangvis Ferri Manufacturing. \nThey met amidst the flames of war and saved each other, and they have decided to join hands and carve their own path through this tumultuous era.
 @WEAP-GRAYTHORN-NAME=Graythorn
 @WEAP-GRAYTHORN-DESC=A melee weapon that's highly compatible with Phaetusa. Modified based on her combat preferences. It's more maneuverable when wielded.
+
+@DOLL-KSVK-NAME=DUSHEVNAYA
+@DOLL-KSVK-DESC=A highly sensitive Doll who has lost her neural records, persistently searching for her past and wholeheartedly fulfilling the requests of others. The way she expresses her emotions can be both somewhat exaggerated and immature, often leaving others puzzled in her wake. In truth, these mannerisms are simply a way to mask her own awkwardness and insecurities.
+@WEAP-KSVK-NAME=KSVK
+@WEAP-KSVK-DESC=Placeholder.
+@ammo_127x108_fmj_ksvk_name=12.7x108mm FMJ
+@ammo_127x108_fmj_ksvk_desc=Placeholder.

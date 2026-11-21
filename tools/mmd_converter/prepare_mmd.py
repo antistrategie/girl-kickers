@@ -11,18 +11,32 @@ This script prepares MMD (PMX) models for use in Door Kickers 2 by:
 7. Baking all materials to a single texture
 8. Replacing materials with the baked texture
 9. Converting the texture to DDS (requires ImageMagick)
+
+Options:
+  --keep-weights        keep the model's own MMD skin weights, mapped onto the DK2 skeleton
+                        (see mmd_weights.py), instead of leaving add_weights.py to guess them
+                        from a reference doll. Then run add_weights.py with --keep-weights.
+  --drop-materials A,B  delete faces whose material name starts with any of these first, e.g.
+                        Emotion for GFL2 rips' blush and tear overlays.
 """
 
 import shutil
+import statistics
 import subprocess
+import sys
 from pathlib import Path
 
+import bmesh
 import bpy
+
+sys.path.insert(0, str(Path(__file__).parent))
+import mmd_weights
 
 # Configuration
 TARGET_HEIGHT = 1.92  # metres
 MAX_FACES = 40000
 TEXTURE_SIZE = 4096
+DDS_SIZE = 2048  # the roster's doll textures
 
 # Get the script's directory for output
 SCRIPT_DIR = Path(__file__).parent
@@ -62,6 +76,33 @@ def get_model_name(pmx_path):
     if name.endswith("Default"):
         name = name[:-7]
     return name.lower().replace(" ", "_")
+
+
+def get_flag(name):
+    return name in sys.argv
+
+
+def get_option(name):
+    for i, arg in enumerate(sys.argv):
+        if arg == name and i + 1 < len(sys.argv):
+            return sys.argv[i + 1]
+    return None
+
+
+def drop_materials(mesh, prefixes):
+    """Delete faces whose material name starts with any of the prefixes."""
+    drop = {
+        i
+        for i, m in enumerate(mesh.data.materials)
+        if m and any(m.name.startswith(p) for p in prefixes)
+    }
+    bm = bmesh.new()
+    bm.from_mesh(mesh.data)
+    faces = [f for f in bm.faces if f.material_index in drop]
+    bmesh.ops.delete(bm, geom=faces, context="FACES")
+    bm.to_mesh(mesh.data)
+    bm.free()
+    print(f"Removed {len(faces)} faces using {', '.join(prefixes)} materials")
 
 
 def clear_scene():
@@ -272,12 +313,27 @@ def create_new_uvs(mesh):
 
     new_uv.active = True
 
-    # Enter edit mode to repack
-    bpy.ops.object.mode_set(mode="EDIT")
-    bpy.ops.mesh.select_all(action="SELECT")
+    # Average island scale over the faces with real UV area only. Some rips map faces to a
+    # point or a line in UV space, and averaging would blow those up to fill the atlas.
+    bm = bmesh.new()
+    bm.from_mesh(mesh.data)
+    uvl = bm.loops.layers.uv["BakedUV"]
 
-    # Average islands scale to normalize sizes
+    def uv_area(f):
+        pts = [loop[uvl].uv for loop in f.loops]
+        return abs(sum(pts[i].x * pts[i - 1].y - pts[i - 1].x * pts[i].y for i in range(len(pts)))) / 2
+
+    ratio = {f.index: uv_area(f) / max(f.calc_area(), 1e-12) for f in bm.faces}
+    bm.free()
+    med = statistics.median(ratio.values())
+    degenerate = {i for i, r in ratio.items() if r < med * 1e-3}
+    for f in mesh.data.polygons:
+        f.select = f.index not in degenerate
+    bpy.ops.object.mode_set(mode="EDIT")
+    bpy.context.tool_settings.use_uv_select_sync = True
     bpy.ops.uv.average_islands_scale()
+    bpy.ops.mesh.select_all(action="SELECT")
+    print(f"{len(degenerate)} faces with degenerate UVs left out of the averaging")
 
     # Pack islands with small margin
     bpy.ops.uv.pack_islands(margin=0.001)
@@ -577,6 +633,8 @@ def main():
     # Find main objects
     main_mesh = find_main_mesh()
     armature = find_armature()
+    keep_weights = get_flag("--keep-weights")
+    bone_map = mmd_weights.bone_map(armature) if keep_weights and armature else None
 
     # Delete armature first
     print("\nRemoving MMD armature...")
@@ -593,9 +651,17 @@ def main():
     print("\nRemoving shape keys...")
     delete_shape_keys(main_mesh)
 
+    drop = get_option("--drop-materials")
+    if drop:
+        drop_materials(main_mesh, drop.split(","))
+
     # Scale to target height
     print(f"\nScaling to {TARGET_HEIGHT}m...")
     scale_to_height(main_mesh, TARGET_HEIGHT)
+
+    if bone_map:
+        print("\nMapping MMD weights onto the DK2 skeleton...")
+        mmd_weights.remap(main_mesh, bone_map)
 
     # Decimate if needed
     print(f"\nChecking face count (max: {MAX_FACES})...")
@@ -634,7 +700,15 @@ def main():
         print(f"\nConverting texture to DDS...")
         try:
             subprocess.run(
-                ["magick", str(output_path), "-define", "dds:compression=dxt5", str(dds_path)],
+                [
+                    "magick",
+                    str(output_path),
+                    "-resize",
+                    f"{DDS_SIZE}x{DDS_SIZE}",
+                    "-define",
+                    "dds:compression=dxt5",
+                    str(dds_path),
+                ],
                 check=True,
             )
             print(f"Saved DDS to {dds_path}")
@@ -656,7 +730,8 @@ def main():
         print(f"DDS:     {dds_path}")
     print(f"Blend:   {blend_path}")
     print("\nNext step:")
-    print(f"  mise run add-weights {blend_path} /path/to/reference.khm")
+    keep = " --keep-weights" if bone_map else ""
+    print(f"  mise run add-weights --blend {blend_path} --reference /path/to/reference.khm{keep}")
     print(f"{'=' * 60}\n")
 
 

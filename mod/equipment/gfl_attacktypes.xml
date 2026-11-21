@@ -5309,6 +5309,158 @@
                 critChanceAdd="10"
             />
         </AttackType>
+    <!-- KSVK DUSHEVNAYA (cloned from the OM-50) -->
+
+        <AttackType name="GFL_CQC_KSVK">
+        <!-- Under 4m. -->
+            <ModifiableParams
+                minAimTime="340"
+                maxAimTime="340"
+                roundsPerSecondOverride="0"
+                minShots="1"
+                maxShots="1"
+                resetTime="0"
+                accuracyAdd="0"
+                followupShotAccuracyAdd="0"
+                critChanceAdd="0"
+            />
+        </AttackType>
+
+        <AttackType name="GFL_Near_KSVK">
+        <!-- Under 8m. -->
+            <ModifiableParams
+                minAimTime="340"
+                maxAimTime="340"
+                roundsPerSecondOverride="0"
+                minShots="1"
+                maxShots="1"
+                resetTime="0"
+                accuracyAdd="0"
+                followupShotAccuracyAdd="0"
+                critChanceAdd="0"
+            />
+        </AttackType>
+
+        <AttackType name="GFL_Close_KSVK">
+        <!-- Under 12m. -->
+            <ModifiableParams
+                minAimTime="350"
+                maxAimTime="400"
+                roundsPerSecondOverride="0"
+                minShots="1"
+                maxShots="1"
+                resetTime="0"
+                accuracyAdd="0"
+                followupShotAccuracyAdd="0"
+                critChanceAdd="0"
+            />
+        </AttackType>
+
+        <AttackType name="GFL_CloseMounted_KSVK">
+        <!-- Under 12m. -->
+            <ModifiableParams
+                minAimTime="350"
+                maxAimTime="400"
+                roundsPerSecondOverride="0"
+                minShots="1"
+                maxShots="1"
+                resetTime="0"
+                accuracyAdd="0"
+                followupShotAccuracyAdd="0"
+                critChanceAdd="60"
+            />
+        </AttackType>
+
+        <AttackType name="GFL_Medium_KSVK">
+        <!-- Under 16m. -->
+            <ModifiableParams
+                minAimTime="350"
+                maxAimTime="450"
+                roundsPerSecondOverride="0"
+                minShots="1"
+                maxShots="1"
+                resetTime="0"
+                accuracyAdd="0"
+                followupShotAccuracyAdd="0"
+                critChanceAdd="0"
+            />
+        </AttackType>
+
+        <AttackType name="GFL_MediumMounted_KSVK">
+        <!-- Under 16m. -->
+            <ModifiableParams
+                minAimTime="350"
+                maxAimTime="450"
+                roundsPerSecondOverride="0"
+                minShots="1"
+                maxShots="1"
+                resetTime="0"
+                accuracyAdd="0"
+                followupShotAccuracyAdd="0"
+                critChanceAdd="60"
+            />
+        </AttackType>
+
+        <AttackType name="GFL_MedEdge_KSVK">
+        <!-- Under 20m. -->
+            <ModifiableParams
+                minAimTime="350"
+                maxAimTime="450"
+                roundsPerSecondOverride="0"
+                minShots="1"
+                maxShots="1"
+                resetTime="0"
+                accuracyAdd="0"
+                followupShotAccuracyAdd="0"
+                critChanceAdd="0"
+            />
+        </AttackType>
+
+        <AttackType name="GFL_MedEdgeMounted_KSVK">
+        <!-- Under 20m. -->
+            <ModifiableParams
+                minAimTime="350"
+                maxAimTime="450"
+                roundsPerSecondOverride="0"
+                minShots="1"
+                maxShots="1"
+                resetTime="0"
+                accuracyAdd="0"
+                followupShotAccuracyAdd="0"
+                critChanceAdd="60"
+            />
+        </AttackType>
+
+        <AttackType name="GFL_Extended_KSVK">
+        <!-- Beyond 20m. -->
+            <ModifiableParams
+                minAimTime="350"
+                maxAimTime="500"
+                roundsPerSecondOverride="0"
+                minShots="1"
+                maxShots="1"
+                resetTime="0"
+                accuracyAdd="0"
+                followupShotAccuracyAdd="0"
+                critChanceAdd="20"
+            />
+        </AttackType>
+
+        <AttackType name="GFL_ExtendedMounted_KSVK">
+        <!-- Beyond 20m. -->
+            <ModifiableParams
+                minAimTime="350"
+                maxAimTime="500"
+                roundsPerSecondOverride="0"
+                minShots="1"
+                maxShots="1"
+                resetTime="0"
+                accuracyAdd="0"
+                followupShotAccuracyAdd="0"
+                critChanceAdd="60"
+            />
+        </AttackType>
+
     <!-- GRAYTHORN PHAETUSA (cloned from Hare's blade) -->
 
         <AttackType name="GFL_GRAYTHORN_MeleeAttack">
