@@ -120,6 +120,30 @@
 @helmet_gfl_support_name=Support Core
 @helmet_gfl_support_desc=Remolding Core designed for Support Dolls. Enhances the Doll's general mobility and room clearing capability at the cost of a steep reduction to the Doll's survivability against critical hits to essential Doll Frame components.
 
+@helmet_gfl_vanguard_flanker_name=Vanguard: Flanker
+@helmet_gfl_vanguard_flanker_desc=High-speed maneuver specialists who quickly reach secondary entry points and cross open angles to flank distracted enemies. Features high movement speed, rapid turn rate and access to Flanker-type armor (reinforced sides and back for safely dashing through open spaces, weak front against head-on fire).
+
+@helmet_gfl_vanguard_fencer_name=Vanguard: Fencer
+@helmet_gfl_vanguard_fencer_desc=Close-quarters shock duelists who rush headlong into tight rooms to overwhelm targets with devastating melee weapons. Features the highest movement speed, highest turn rate, full headshot protection, and access to Fencer-type dollframes (heavy frontal protection against head-on fire, extremely weak sides and back).
+
+@helmet_gfl_bulwark_pointman_name=Bulwark: Pointman
+@helmet_gfl_bulwark_pointman_desc=Dynamic frontline leaders who spearhead room entries and hold forward angles under direct fire. Features very high HP, rapid turn rate, full headshot protection and the largest breaching tool capacity in the roster.
+
+@helmet_gfl_bulwark_linebacker_name=Bulwark: Linebacker
+@helmet_gfl_bulwark_linebacker_desc=Heavy frontline anchors built to soak sustained fire and hold lethal choke points during high-threat breaches. Features very high HP, full headshot protection, increased breaching capacity, and access to Linebacker-type dollframes (heavy 360-degree protection across front, sides, and back, at the cost of slower movement).
+
+@helmet_gfl_sentinel_aggressor_name=Sentinel: Aggressor
+@helmet_gfl_sentinel_aggressor_desc=Relentless frontline executioners who push with the squad and win straight-up gunfights through sheer lethality. Features standard movement speed, rapid turn rate, and a high critical hit chance for instant-kill headshots.
+
+@helmet_gfl_sentinel_overwatch_name=Sentinel: Overwatch
+@helmet_gfl_sentinel_overwatch_desc=Backline precision marksmen who hold isolated angles to lock down long hallways and eliminate heavy targets from afar, while remaining capable in close quarters. Features the highest critical hit chance in the roster and rapid turn rate, at the cost of slower movement speed.
+
+@helmet_gfl_support_goblin_name=Support: Goblin
+@helmet_gfl_support_goblin_desc=Tactical ordnance specialists who relentlessly control rooms and soften entrenched threats with throwable utilities. Features rapid grenade deployment and the largest throwable capacity in the roster, at the cost of extremely reduced critical hit lethality.
+
+
+
+
 @helmet_gfl_nvg1_name=Night Eyes TIS
 @helmet_gfl_nvg1_desc=Thermal Imaging System designed by Mayling to integrate seamlessly to the optical components of any Doll Frame the Commander deploys in the field. Mayling claims it is based on the Wolf Eyes System of DEFY... but Groza claims no significant power drain is happening during its use, but nonetheless impressed that it is very effective.
 

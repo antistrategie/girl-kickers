@@ -7918,6 +7918,62 @@
 
     <!-- GRAYTHORN PHAETUSA -->
 
+        <Bind eqp="GFL-WEAP-GRAYTHORN">
+            <to name="BLADE_GFL_GRAYTHORN" />
+            <to name="NOTHINGBURGER_GFL" />
+        </Bind>
+        <Firearm
+            name="GFL-WEAP-GRAYTHORN"
+            inventoryBinding="PrimaryWeapon"
+            category="melee"
+            unlockCost="6"
+            tooltip="@WEAP-GRAYTHORN-NAME"
+            description="@WEAP-GRAYTHORN-DESC"
+            img="data/models/signatures/graythorn_ui.dds"
+            animationSet="melee"
+        >
+            <MobilityModifiers
+                moveSpeedModifierPercent="0"
+                turnSpeedModifierPercent="0"
+            />
+            <RenderObject3D
+                model="data/models/signatures/graythorn.khm"
+                skipGOSSAO="true"
+                diffuseTex="data/models/signatures/graythorn.dds"
+            />
+
+            <ModifiableParams
+                changeInTime="0"
+                changeOutTime="0"
+                efficiencyPercent="100"
+                audibleSoundRadius="1.2"
+                meleeDamageBonus="50"
+                meleeReach="1.2"
+                meleeAttackCooldown="350"
+                meleeAttackDuration="300"
+                roundsPerMagazine="0"
+                reloadTime="5"
+                reloadEmptyTime="5"
+                readyTime="20"
+                guardTime="20"
+                accuracyStart="200"
+                accuracyEnd="200"
+                accuracyStartDist="4"
+                accuracyEndDist="100"
+            />
+
+            <Params operationInfoText="@firearm_operation_melee" />
+
+            <AttackTypes>
+                <AttackType name="GFL_GRAYTHORN_MeleeAttack" rangeMeters="9999" />
+            </AttackTypes>
+
+            <Sounds>
+                <Fire name="melee_hit" />
+            </Sounds>
+        </Firearm>
+
+
 <!-- UNRELEASED -->
 
     <!-- MK23 BASTI -->

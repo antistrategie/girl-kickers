@@ -194,6 +194,170 @@
         </Params>
     </Armor>
 
+<!-- Class Designations -->
+
+    <!-- Vanguard: Flanker -->
+
+        <!-- High-speed maneuver specialists who quickly reach secondary entry points and cross open angles to flank distracted enemies. Features high movement speed, rapid turn rate and access to Flanker-type dollframes (reinforced sides and back for safely dashing through open spaces, weak front against head-on fire). -->
+
+        <Helmet
+            name="GFL_VanFlanker"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_vanguard_flanker_name"
+            description="@helmet_gfl_vanguard_flanker_desc"
+            img="data/models/dolls/attachments/vanguard_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="50"
+                    piercingProtectionLevel="40"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Vanguard: Fencer -->
+
+        <!-- Close-quarters shock duelists who rush headlong into tight rooms to overwhelm targets with devastating melee weapons. Features the highest movement speed, highest turn rate, full headshot protection, and access to Fencer-type dollframes (heavy frontal protection against head-on fire, extremely weak sides and back). -->
+
+        <Helmet
+            name="GFL_VanFencer"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_vanguard_fencer_name"
+            description="@helmet_gfl_vanguard_fencer_desc"
+            img="data/models/dolls/attachments/vanguard_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="100"
+                    piercingProtectionLevel="80"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Bulwark: Pointman -->
+
+        <!-- Dynamic frontline leaders who spearhead room entries and hold forward angles under direct fire. Features very high HP, rapid turn rate, full headshot protection and the largest breaching tool capacity in the roster. -->
+
+        <Helmet
+            name="GFL_BulPointman"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_bulwark_pointman_name"
+            description="@helmet_gfl_bulwark_pointman_desc"
+            img="data/models/dolls/attachments/bulwark_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="100"
+                    piercingProtectionLevel="80"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Bulwark: Linebacker -->
+
+        <!-- Heavy frontline anchors built to soak sustained fire and hold lethal choke points during high-threat breaches. Features very high HP, full headshot protection, increased breaching capacity, and access to Linebacker-type dollframes (heavy 360-degree protection across front, sides, and back, at the cost of slower movement). -->
+
+        <Helmet
+            name="GFL_BulLinebacker"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_bulwark_linebacker_name"
+            description="@helmet_gfl_bulwark_linebacker_desc"
+            img="data/models/dolls/attachments/bulwark_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="100"
+                    piercingProtectionLevel="80"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Sentinel: Aggressor -->
+
+        <!-- Relentless frontline executioners who push with the squad and win straight-up gunfights through sheer lethality. Features standard movement speed, rapid turn rate, and a high critical hit chance for instant-kill headshots. -->
+
+        <Helmet
+            name="GFL_SentiAggressor"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_sentinel_aggressor_name"
+            description="@helmet_gfl_sentinel_aggressor_desc"
+            img="data/models/dolls/attachments/sentinel_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="50"
+                    piercingProtectionLevel="40"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Sentinel: Overwatch -->
+
+        <!-- Backline precision marksmen who hold isolated angles to lock down long hallways and eliminate heavy targets from afar, while remaining capable in close quarters. Features the highest critical hit chance in the roster and rapid turn rate, at the cost of slower movement speed. -->
+
+        <Helmet
+            name="GFL_SentiOverwatch"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_sentinel_overwatch_name"
+            description="@helmet_gfl_sentinel_overwatch_desc"
+            img="data/models/dolls/attachments/sentinel_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="100"
+                    piercingProtectionLevel="40"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Support: Goblin -->
+
+        <Helmet
+            name="GFL_SuppGoblin"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_support_goblin_name"
+            description="@helmet_gfl_support_goblin_desc"
+            img="data/models/dolls/attachments/support_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="50"
+                    piercingProtectionLevel="40"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Support: Angel -->
+
+
 <!-- Basic Core -->
 
     <Helmet

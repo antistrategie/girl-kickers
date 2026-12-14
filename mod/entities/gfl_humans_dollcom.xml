@@ -75,7 +75,6 @@
 
             <Equipment>
                 <Item name="GFL-WEAP-PLUEDGE" />
-                <Item name="GFL-WEAP-ULLRID-BOW" />
                 <Item name="GFL_FeetOfGunmetal" />
                 <Item name="GFL_Lockpick" />
                 <Item name="GFL_BasicCore" />

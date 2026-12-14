@@ -3719,23 +3719,24 @@
                 />
             </Params>
         </Ammo>
-    <!-- GALIL ARM LITTARA (cloned from the PKP) -->
+
+    <!-- GALIL ARM LITTARA (cloned from the XCR) -->
 
         <Ammo
-            name="762x54RFMJNSU_GFL_GALILARM"
-            tooltip="@ammo_762x54r_fmj_nsu_galilarm_name"
-            description="@ammo_762x54r_fmj_nsu_galilarm_desc"
-            img="data/models/weapons/attachments/m80_ammo_ui.dds"
+            name="556FMJEPR_GFL_GALILARM"
+            tooltip="@ammo_556_fmj_epr_name"
+            description="@ammo_556_fmj_epr_desc"
+            img="data/models/weapons/attachments/m855a1_ammo_ui.dds"
         >
+            <!-- Rounds per Second should reflect the actual RPM of the gun/60. -->
             <Params
-                roundsPerSecond="10.8"
+                roundsPerSecond="14.2"
                 audibleSoundRadius="100"
                 physicsImpactForce="2.0"
-                suppressionScale="3.0"
             >
                 <Damage
-                    start="34"
-                    end="30"
+                    start="28"
+                    end="24"
                     startDist="0"
                     endDist="100"
                 />
@@ -3746,13 +3747,47 @@
                     endDist="100"
                 />
                 <ArmorPenetration
-                    start="60"
-                    end="60"
+                    start="50"
+                    end="50"
                     startDist="0"
                     endDist="100"
                 />
             </Params>
         </Ammo>
+
+        <Ammo
+            name="556APFSF_GFL_GALILARM" unlockCost="6"
+            tooltip="@ammo_556_apf_sf_name"
+            description="@ammo_556_apf_sf_desc"
+            img="data/models/weapons/attachments/mk318_ammo_ui.dds"
+        >
+            <!-- Rounds per Second should reflect the actual RPM of the gun/60. -->
+            <Params
+                roundsPerSecond="14.2"
+                audibleSoundRadius="100"
+                physicsImpactForce="2.0"
+            >
+                <Damage
+                    start="36"
+                    end="32"
+                    startDist="0"
+                    endDist="40"
+                />
+                <CriticalChancePercent
+                    start="0"
+                    end="0"
+                    startDist="0"
+                    endDist="100"
+                />
+                <ArmorPenetration
+                    start="70"
+                    end="20"
+                    startDist="5"
+                    endDist="20"
+                />
+            </Params>
+        </Ammo>
+
     <!-- LS/26 BALTHILDE (cloned from the Lewis) -->
 
         <Ammo
