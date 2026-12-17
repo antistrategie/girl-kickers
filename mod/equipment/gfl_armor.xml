@@ -336,6 +336,8 @@
 
     <!-- Support: Goblin -->
 
+        <!-- Tactical ordnance specialists who relentlessly control rooms and soften entrenched threats with throwable utilities. Features rapid grenade deployment and the largest throwable capacity in the roster, at the cost of extremely reduced critical hit lethality. -->
+
         <Helmet
             name="GFL_SuppGoblin"
             inventoryBinding="Helmet"
@@ -357,6 +359,142 @@
 
     <!-- Support: Angel -->
 
+        <!-- Dedicated combat medics who can potently patch up wounded allies and act as a backup anchor during prolonged operations. Features slightly higher HP, the largest healing gear capacity in the roster, and exclusive access to improved medical utilities, at the cost of extremely reduced critical hit lethality. -->
+
+        <Helmet
+            name="GFL_SuppAngel"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_support_angel_name"
+            description="@helmet_gfl_support_angel_desc"
+            img="data/models/dolls/attachments/support_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="50"
+                    piercingProtectionLevel="40"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Solo: The Strongest -->
+
+        <!-- The undisputed physical apex of all Second-Generation T-Dolls. Single-handedly capable of breaking through hardened positions and overpowering entire rooms through sheer might and force of will. Features very high HP, high movement speed, rapid turn rate, full headshot protection, and peak assault lethality, at the cost of a locked custom Dollframe and occupying two deployment slots. -->
+
+        <Helmet
+            name="GFL_SoloVoymastina"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_solo_voymastina_name"
+            description="@helmet_gfl_solo_voymastina_desc"
+            img="data/models/dolls/attachments/basiccore_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="100"
+                    piercingProtectionLevel="80"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Solo: The Only One -->
+
+        <!-- An elite lone-wolf operative who insists she is all you need, dominating gunfights and clearing entrenched rooms independently with precision fire and heavy ordnance. Features high movement speed, peak turn rate, high critical hit lethality, and expanded throwable capacity, at the cost of a locked custom Dollframe and occupying two deployment slots. -->
+        
+        <Helmet
+            name="GFL_SoloClucky"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_solo_clucky_name"
+            description="@helmet_gfl_solo_clucky_desc"
+            img="data/models/dolls/attachments/basiccore_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="70"
+                    piercingProtectionLevel="40"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Solo: Zenith -->
+
+        <!-- A relentless Third-Generation melee dreadnought who waltzes straight through heavy fire to cleave through threats in brutal close quarters. Features massive HP, rapid turn rate, full headshot protection, and heavy frontal deflection capability, at the cost of moderate movement speed for a melee specialist, a locked custom Dollframe, and occupying two deployment slots. -->
+    
+        <Helmet
+            name="GFL_SoloIgla"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_solo_igla_name"
+            description="@helmet_gfl_solo_igla_desc"
+            img="data/models/dolls/attachments/basiccore_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="100"
+                    piercingProtectionLevel="80"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Solo: The Agent -->
+
+        <!-- Sangvis Ferri's calculating former second-in-command, ruthless at dismantling enemy defenses with cold precision and total battlefield awareness. Features boosted HP, rapid turn rate, full headshot protection, and high critical hit lethality, at the cost of a locked custom Dollframe and occupying two deployment slots. -->
+  
+        <Helmet
+            name="GFL_SoloAgent"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_solo_agent_name"
+            description="@helmet_gfl_solo_agent_desc"
+            img="data/models/dolls/attachments/basiccore_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="100"
+                    piercingProtectionLevel="80"
+                />
+            </Params>
+        </Helmet>
+
+    <!-- Solo: The Destroyer -->
+
+        <!-- A chaotic Sangvis Ferri Ringleader who shatters fortified rooms with heavy shotgun blasts and relentless explosive barrages. Features boosted HP, full headshot protection, and massive explosive utility capacity, at the cost of a locked custom Dollframe and occupying two deployment slots. -->
+            
+        <Helmet
+            name="GFL_SoloDestroyer"
+            inventoryBinding="Helmet"
+            unlockCost="0"
+            tooltip="@helmet_gfl_solo_destroyer_name"
+            description="@helmet_gfl_solo_destroyer_desc"
+            img="data/models/dolls/attachments/basiccore_ui.dds"
+        >
+            <MobilityModifiers moveSpeedModifierPercent="0" turnSpeedModifierPercent="0" />
+            <ConcealmentModifier add="0" />
+            <Params nvgByDefault="true">
+                <ProtectionArc
+                    degrees="360"
+                    coveragePercent="100"
+                    piercingProtectionLevel="80"
+                />
+            </Params>
+        </Helmet>
+    
 
 <!-- Basic Core -->
 
