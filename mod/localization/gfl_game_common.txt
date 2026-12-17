@@ -141,9 +141,24 @@
 @helmet_gfl_support_goblin_name=Support: Goblin
 @helmet_gfl_support_goblin_desc=Tactical ordnance specialists who relentlessly control rooms and soften entrenched threats with throwable utilities. Features rapid grenade deployment and the largest throwable capacity in the roster, at the cost of extremely reduced critical hit lethality.
 
+@helmet_gfl_support_angel_name=Support: Angel
+@helmet_gfl_support_angel_desc=Dedicated combat medics who can potently patch up wounded allies and act as a backup anchor during prolonged operations. Features slightly higher HP, the largest healing gear capacity in the roster, and exclusive access to improved medical utilities, at the cost of extremely reduced critical hit lethality.
 
+@helmet_gfl_solo_voymastina_name=Solo: The Strongest
+@helmet_gfl_solo_voymastina_desc=The undisputed physical apex of all Second-Generation T-Dolls. Single-handedly capable of breaking through hardened positions and overpowering entire rooms through sheer might and force of will. Features very high HP, high movement speed, rapid turn rate, full headshot protection, and peak assault lethality, at the cost of a locked custom Dollframe and occupying two deployment slots.
 
+@helmet_gfl_solo_clucky_name=Solo: The Only One
+@helmet_gfl_solo_clucky_desc=n elite lone-wolf operative who insists she is all you need, dominating gunfights and clearing entrenched rooms independently with precision fire and heavy ordnance. Features high movement speed, peak turn rate, high critical hit lethality, and expanded throwable capacity, at the cost of a locked custom Dollframe and occupying two deployment slots.
 
+@helmet_gfl_solo_igla_name=Solo: The Zenith
+@helmet_gfl_solo_igla_desc= A relentless Third-Generation melee dreadnought who waltzes straight through heavy fire to cleave through threats in brutal close quarters. Features massive HP, rapid turn rate, full headshot protection, and heavy frontal deflection capability, at the cost of moderate movement speed for a melee specialist, a locked custom Dollframe, and occupying two deployment slots.
+
+@helmet_gfl_solo_agent_name=Solo: The Agent
+@helmet_gfl_solo_agent_desc=Sangvis Ferri's calculating former second-in-command, ruthless at dismantling enemy defenses with cold precision and total battlefield awareness. Features boosted HP, rapid turn rate, full headshot protection, and high critical hit lethality, at the cost of a locked custom Dollframe and occupying two deployment slots.
+
+@helmet_gfl_solo_destroyer_name=Solo: The Destroyer
+@helmet_gfl_solo_destroyer_desc=A chaotic Sangvis Ferri Ringleader who shatters fortified rooms with heavy shotgun blasts and relentless explosive barrages. Features boosted HP, full headshot protection, and massive explosive utility capacity, at the cost of a locked custom Dollframe and occupying two deployment slots.
+  
 @helmet_gfl_nvg1_name=Night Eyes TIS
 @helmet_gfl_nvg1_desc=Thermal Imaging System designed by Mayling to integrate seamlessly to the optical components of any Doll Frame the Commander deploys in the field. Mayling claims it is based on the Wolf Eyes System of DEFY... but Groza claims no significant power drain is happening during its use, but nonetheless impressed that it is very effective.
 
